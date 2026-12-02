@@ -1,0 +1,1314 @@
+{
+  "schema_version": 1,
+  "nabor_id": "konkurs-grieg-bis-program-badania-podstawowe-nabor-nr-1-1-2026-cd1bdb2b",
+  "zapisano_at": "2026-11-19T16:55:16.195708+00:00",
+  "dokumenty": [
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/1-call-text_37.pdf",
+      "tytul": "1. Call text",
+      "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "sekcja": "Do pobrania",
+      "rola_zrodla": "podstawowy",
+      "nazwa_zrodlowa": "1-call-text_37.pdf",
+      "id": "SRC-26ba77417279",
+      "pobrano_at": "2026-11-19T16:55:08.151473+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "a0efa6ec6d545a8e3848f747370306fca2eab1a7ed165db59ba38fa0e54f6592",
+          "plik": "01-sources/originals/SRC-26ba77417279-1-call-text-a0efa6ec6d54.pdf",
+          "pobrano_at": "2026-11-19T16:55:08.151473+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/18/2026-11/1-call-text_37.pdf",
+      "plik": "01-sources/originals/SRC-26ba77417279-1-call-text-a0efa6ec6d54.pdf",
+      "sha256": "a0efa6ec6d545a8e3848f747370306fca2eab1a7ed165db59ba38fa0e54f6592",
+      "rozmiar": 2624217,
+      "mime": "application/pdf",
+      "odczyt": "czesciowo-odczytany",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-26ba77417279.md",
+      "ograniczenia_odczytu": "Uwzględniono zachowane notatki pełnego ekstraktu s. 1–10. Elementy graficzne oznaczone w ekstrakcie nie zostały odczytane; bez ponownych oględzin.",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/2-call-text-in-polish_37.pdf",
+      "tytul": "2. Call text in Polish",
+      "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "sekcja": "Do pobrania",
+      "rola_zrodla": "podstawowy",
+      "nazwa_zrodlowa": "2-call-text-in-polish_37.pdf",
+      "id": "SRC-e14687003ce1",
+      "pobrano_at": "2026-11-19T16:55:08.702784+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "90b1e1dd2e57c1481b48cc064fd1c931399f4fff5e6ff4822557ee01216c0061",
+          "plik": "01-sources/originals/SRC-e14687003ce1-2-call-text-in-polish-90b1e1dd2e57.pdf",
+          "pobrano_at": "2026-11-19T16:55:08.702784+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/18/2026-11/2-call-text-in-polish_37.pdf",
+      "plik": "01-sources/originals/SRC-e14687003ce1-2-call-text-in-polish-90b1e1dd2e57.pdf",
+      "sha256": "90b1e1dd2e57c1481b48cc064fd1c931399f4fff5e6ff4822557ee01216c0061",
+      "rozmiar": 2707823,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-e14687003ce1.md",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/3-guide-for-applicants-and-evaluators_16.pdf",
+      "tytul": "3. Guide for Applicants and Evaluators",
+      "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "sekcja": "Do pobrania",
+      "rola_zrodla": "podstawowy",
+      "nazwa_zrodlowa": "3-guide-for-applicants-and-evaluators_16.pdf",
+      "id": "SRC-d2c557566f98",
+      "pobrano_at": "2026-11-19T16:55:09.258127+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "ea3180907498654fd1c581a1bea00504f7657a43070edafce25d48849f81d116",
+          "plik": "01-sources/originals/SRC-d2c557566f98-3-guide-for-applicants-and-evaluators-ea3180907498.pdf",
+          "pobrano_at": "2026-11-19T16:55:09.258127+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/18/2026-11/3-guide-for-applicants-and-evaluators_16.pdf",
+      "plik": "01-sources/originals/SRC-d2c557566f98-3-guide-for-applicants-and-evaluators-ea3180907498.pdf",
+      "sha256": "ea3180907498654fd1c581a1bea00504f7657a43070edafce25d48849f81d116",
+      "rozmiar": 854565,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-d2c557566f98.md",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/4-application-form_16.pdf",
+      "tytul": "4. Application form",
+      "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "sekcja": "Do pobrania",
+      "rola_zrodla": "podstawowy",
+      "nazwa_zrodlowa": "4-application-form_16.pdf",
+      "id": "SRC-9ecf13e31768",
+      "pobrano_at": "2026-11-19T16:55:09.527256+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "f98e77b771e456293d293f9653c76093ef98c037f616c8feccc20fcea1d311bd",
+          "plik": "01-sources/originals/SRC-9ecf13e31768-4-application-form-f98e77b771e4.pdf",
+          "pobrano_at": "2026-11-19T16:55:09.527256+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/18/2026-11/4-application-form_16.pdf",
+      "plik": "01-sources/originals/SRC-9ecf13e31768-4-application-form-f98e77b771e4.pdf",
+      "sha256": "f98e77b771e456293d293f9653c76093ef98c037f616c8feccc20fcea1d311bd",
+      "rozmiar": 981076,
+      "mime": "application/pdf",
+      "odczyt": "czesciowo-odczytany",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-9ecf13e31768.md",
+      "ograniczenia_odczytu": "Wykorzystano odczyty s. 1–15 i zachowane doprecyzowania tej samej części. Nie odtworzono nieczytelnej dalszej podhierarchii personelu w automatycznej tabeli s. 12–13 ani końcówki deklaracji przedstawiciela pkt 10 na s. 14. Układ ma trzy kolumny roczne pośrednich i cztery innych zestawień; mapowania kalendarzowego nie potwierdzono. Bez oględzin.",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/5-partnership-agreement-template_19.docx",
+      "tytul": "5. Partnership agreement template",
+      "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "sekcja": "Do pobrania",
+      "rola_zrodla": "podstawowy",
+      "nazwa_zrodlowa": "5-partnership-agreement-template_19.docx",
+      "id": "SRC-7777098caeaf",
+      "pobrano_at": "2026-11-19T16:55:09.982790+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "5831b2d77d9c7293e8113b880c3da87fe81caca4192efef8399bc50c6a3aa2b8",
+          "plik": "01-sources/originals/SRC-7777098caeaf-5-partnership-agreement-template-5831b2d77d9c.docx",
+          "pobrano_at": "2026-11-19T16:55:09.982790+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/18/2026-11/5-partnership-agreement-template_19.docx",
+      "plik": "01-sources/originals/SRC-7777098caeaf-5-partnership-agreement-template-5831b2d77d9c.docx",
+      "sha256": "5831b2d77d9c7293e8113b880c3da87fe81caca4192efef8399bc50c6a3aa2b8",
+      "rozmiar": 72285,
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "odczyt": "czesciowo-odczytany",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-7777098caeaf.md",
+      "ograniczenia_odczytu": "Uwzględniono tekst word/document.xml, artykuły i załączniki. Attachment 5 jest spłaszczoną tabelą; scalenia, pełne zakresy sum oraz przypisy * i ** nie zostały odtworzone. Nie kontrolowano układu oryginału.",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/6-letter-of-intent-template_19.docx",
+      "tytul": "6. Letter of Intent template",
+      "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "sekcja": "Do pobrania",
+      "rola_zrodla": "podstawowy",
+      "nazwa_zrodlowa": "6-letter-of-intent-template_19.docx",
+      "id": "SRC-f765f0ab5ff0",
+      "pobrano_at": "2026-11-19T16:55:10.284964+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "a036f4c4b9b4088068c898a39aee5ee2542881beb38ca0be9a416c47e2d4b3b2",
+          "plik": "01-sources/originals/SRC-f765f0ab5ff0-6-letter-of-intent-template-a036f4c4b9b4.docx",
+          "pobrano_at": "2026-11-19T16:55:10.284964+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/18/2026-11/6-letter-of-intent-template_19.docx",
+      "plik": "01-sources/originals/SRC-f765f0ab5ff0-6-letter-of-intent-template-a036f4c4b9b4.docx",
+      "sha256": "a036f4c4b9b4088068c898a39aee5ee2542881beb38ca0be9a416c47e2d4b3b2",
+      "rozmiar": 23897,
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "odczyt": "odczytany",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-f765f0ab5ff0.md",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/12-guidelines-for-applicants-to-complete-the-ethics-issues-form-in-the-research-project_19.pdf",
+      "tytul": "12. Guidelines for applicants to complete the Ethics Issues form in the research project",
+      "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "sekcja": "Do pobrania",
+      "rola_zrodla": "podstawowy",
+      "nazwa_zrodlowa": "12-guidelines-for-applicants-to-complete-the-ethics-issues-form-in-the-research-project_19.pdf",
+      "id": "SRC-7dd0f292f3a3",
+      "pobrano_at": "2026-11-19T16:55:10.572023+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "0b011acd5f35cbfd1b1e14da84ab7447c656e0c1f87cb736d7012638174e2eec",
+          "plik": "01-sources/originals/SRC-7dd0f292f3a3-12-guidelines-for-applicants-to-complete-the-ethics-issues-form-in-the-research-proje-0b011acd5f35.pdf",
+          "pobrano_at": "2026-11-19T16:55:10.572023+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/18/2026-11/12-guidelines-for-applicants-to-complete-the-ethics-issues-form-in-the-research-project_19.pdf",
+      "plik": "01-sources/originals/SRC-7dd0f292f3a3-12-guidelines-for-applicants-to-complete-the-ethics-issues-form-in-the-research-proje-0b011acd5f35.pdf",
+      "sha256": "0b011acd5f35cbfd1b1e14da84ab7447c656e0c1f87cb736d7012638174e2eec",
+      "rozmiar": 3352612,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-7dd0f292f3a3.md",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/11-guidelines-for-applicants-to-complete-the-data-management-plan-form-in-the-research-project_19.pdf",
+      "tytul": "11. Guidelines for applicants to complete the Data Management Plan form in the research project",
+      "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "sekcja": "Do pobrania",
+      "rola_zrodla": "podstawowy",
+      "nazwa_zrodlowa": "11-guidelines-for-applicants-to-complete-the-data-management-plan-form-in-the-research-project_19.pdf",
+      "id": "SRC-845a0c4d5005",
+      "pobrano_at": "2026-11-19T16:55:11.046648+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "fabaeb66bc595dd5e756825e24dcfcdc28bb750408b062a4a8eb6a7757a6c599",
+          "plik": "01-sources/originals/SRC-845a0c4d5005-11-guidelines-for-applicants-to-complete-the-data-management-plan-form-in-the-researc-fabaeb66bc59.pdf",
+          "pobrano_at": "2026-11-19T16:55:11.046648+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/18/2026-11/11-guidelines-for-applicants-to-complete-the-data-management-plan-form-in-the-research-project_19.pdf",
+      "plik": "01-sources/originals/SRC-845a0c4d5005-11-guidelines-for-applicants-to-complete-the-data-management-plan-form-in-the-researc-fabaeb66bc59.pdf",
+      "sha256": "fabaeb66bc595dd5e756825e24dcfcdc28bb750408b062a4a8eb6a7757a6c599",
+      "rozmiar": 1853896,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-845a0c4d5005.md",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/13-code-of-the-national-science-centre-on-research-integrity-and-applying-for-research-funding_19.pdf",
+      "tytul": "13. Code of the National Science Centre on research integrity and applying for research funding",
+      "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "sekcja": "Do pobrania",
+      "rola_zrodla": "pomocniczy",
+      "nazwa_zrodlowa": "13-code-of-the-national-science-centre-on-research-integrity-and-applying-for-research-funding_19.pdf",
+      "id": "SRC-739020360e14",
+      "pobrano_at": "2026-11-19T16:55:11.578887+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "22fa5f4cb2b130a07a8f91604b748ecfdb87d3055f979f8b1b33401f6262b8b7",
+          "plik": "01-sources/originals/SRC-739020360e14-13-code-of-the-national-science-centre-on-research-integrity-and-applying-for-researc-22fa5f4cb2b1.pdf",
+          "pobrano_at": "2026-11-19T16:55:11.578887+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/18/2026-11/13-code-of-the-national-science-centre-on-research-integrity-and-applying-for-research-funding_19.pdf",
+      "plik": "01-sources/originals/SRC-739020360e14-13-code-of-the-national-science-centre-on-research-integrity-and-applying-for-researc-22fa5f4cb2b1.pdf",
+      "sha256": "22fa5f4cb2b130a07a8f91604b748ecfdb87d3055f979f8b1b33401f6262b8b7",
+      "rozmiar": 3425607,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-739020360e14.md",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/14-proposal-submission-procedure_19.pdf",
+      "tytul": "14. Proposal submission procedure",
+      "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "sekcja": "Do pobrania",
+      "rola_zrodla": "podstawowy",
+      "nazwa_zrodlowa": "14-proposal-submission-procedure_19.pdf",
+      "id": "SRC-321e1e28b827",
+      "pobrano_at": "2026-11-19T16:55:12.094034+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "be43447113ce347fa2bc42e08df33b2818833d70a58820ef8e54453b309701b1",
+          "plik": "01-sources/originals/SRC-321e1e28b827-14-proposal-submission-procedure-be43447113ce.pdf",
+          "pobrano_at": "2026-11-19T16:55:12.094034+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/18/2026-11/14-proposal-submission-procedure_19.pdf",
+      "plik": "01-sources/originals/SRC-321e1e28b827-14-proposal-submission-procedure-be43447113ce.pdf",
+      "sha256": "be43447113ce347fa2bc42e08df33b2818833d70a58820ef8e54453b309701b1",
+      "rozmiar": 485131,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-321e1e28b827.md",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/15-expert-teams-of-the-national-science-centre-formation-and-appointing_19.pdf",
+      "tytul": "15. Expert Teams of the National Science Centre – formation and appointing",
+      "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "sekcja": "Do pobrania",
+      "rola_zrodla": "pomocniczy",
+      "nazwa_zrodlowa": "15-expert-teams-of-the-national-science-centre-formation-and-appointing_19.pdf",
+      "id": "SRC-e45012232cc2",
+      "pobrano_at": "2026-11-19T16:55:12.228485+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "068b2d15abb2d795cf44ca98d44a0b77032b8892d07ba63ba6b0a83809303617",
+          "plik": "01-sources/originals/SRC-e45012232cc2-15-expert-teams-of-the-national-science-centre-formation-and-appointing-068b2d15abb2.pdf",
+          "pobrano_at": "2026-11-19T16:55:12.228485+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/18/2026-11/15-expert-teams-of-the-national-science-centre-formation-and-appointing_19.pdf",
+      "plik": "01-sources/originals/SRC-e45012232cc2-15-expert-teams-of-the-national-science-centre-formation-and-appointing-068b2d15abb2.pdf",
+      "sha256": "068b2d15abb2d795cf44ca98d44a0b77032b8892d07ba63ba6b0a83809303617",
+      "rozmiar": 161605,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-e45012232cc2.md",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/links_16.docx",
+      "tytul": "Links",
+      "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "sekcja": "Do pobrania",
+      "rola_zrodla": "pomocniczy",
+      "nazwa_zrodlowa": "links_16.docx",
+      "id": "SRC-6791146c64af",
+      "pobrano_at": "2026-11-19T16:55:13.274806+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "0819b8b70e4e227e76603f6308d41c0f6c96387e0ddb520b7cdf75f80777d3d7",
+          "plik": "01-sources/originals/SRC-6791146c64af-links-0819b8b70e4e.docx",
+          "pobrano_at": "2026-11-19T16:55:13.274806+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/18/2026-11/links_16.docx",
+      "plik": "01-sources/originals/SRC-6791146c64af-links-0819b8b70e4e.docx",
+      "sha256": "0819b8b70e4e227e76603f6308d41c0f6c96387e0ddb520b7cdf75f80777d3d7",
+      "rozmiar": 13487,
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "odczyt": "odczytany",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-6791146c64af.md",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/18/2026-07/zfn_webinar_08-07-2026-1.pdf",
+      "tytul": "Prezentacja z webinaru dla konkursów GRIEG BIS i C&C Kick-off (8 lipca 2026 r.)",
+      "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/news/new-materials-applicants-basic-research-programme-calls",
+      "sekcja": "Materiały",
+      "rola_zrodla": "pomocniczy",
+      "nazwa_zrodlowa": "zfn_webinar_08-07-2026-1.pdf",
+      "id": "SRC-929b148128ee",
+      "pobrano_at": "2026-11-19T16:55:14.497615+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "e69f0efd86c2f0787cc7cf85600e18b41f18c117f20249356e7a4744d5b9beb5",
+          "plik": "01-sources/originals/SRC-929b148128ee-prezentacja-z-webinaru-dla-konkursow-grieg-bis-i-c-c-kick-off-8-lipca-2026-r-e69f0efd86c2.pdf",
+          "pobrano_at": "2026-11-19T16:55:14.497615+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/18/2026-07/zfn_webinar_08-07-2026-1.pdf",
+      "plik": "01-sources/originals/SRC-929b148128ee-prezentacja-z-webinaru-dla-konkursow-grieg-bis-i-c-c-kick-off-8-lipca-2026-r-e69f0efd86c2.pdf",
+      "sha256": "e69f0efd86c2f0787cc7cf85600e18b41f18c117f20249356e7a4744d5b9beb5",
+      "rozmiar": 2041145,
+      "mime": "application/pdf",
+      "odczyt": "czesciowo-odczytany",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-929b148128ee.md",
+      "ograniczenia_odczytu": "Notatki prezentacji deklarują s. 1–80. Nie odczytano treści s. 3–4, grafiki/listy s. 22 ani interfejsu s. 78–79. Materiał pomocniczy obejmuje kilka konkursów; nie zastępuje formularza.",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://www.ncn.gov.pl/sites/default/files/pliki/raporty/ncn-2011-2015-rozklad-plci.pdf",
+      "tytul": "Raport NCN o rozkładzie płci przywołany w FAQ (statystyki poglądowe)",
+      "strona_pochodzenia": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+      "sekcja": "Q&A: webinar 3 września 2026 r. / WYMOGI FORMALNE/OCENA/KWESTIE MERYTORYCZNE",
+      "rola_zrodla": "pomocniczy",
+      "nazwa_zrodlowa": "ncn-2011-2015-rozklad-plci.pdf",
+      "id": "SRC-06b13c0d83a1",
+      "pobrano_at": "2026-11-19T16:55:15.000088+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "31f0352474454864891617180d241b992180f5b474a8a0d65de6a6315c477bc5",
+          "plik": "01-sources/originals/SRC-06b13c0d83a1-raport-ncn-o-rozkladzie-plci-przywolany-w-faq-statystyki-pogladowe-31f035247445.pdf",
+          "pobrano_at": "2026-11-19T16:55:15.000088+00:00"
+        }
+      ],
+      "url_koncowy": "https://www.ncn.gov.pl/sites/default/files/pliki/raporty/ncn-2011-2015-rozklad-plci.pdf",
+      "plik": "01-sources/originals/SRC-06b13c0d83a1-raport-ncn-o-rozkladzie-plci-przywolany-w-faq-statystyki-pogladowe-31f035247445.pdf",
+      "sha256": "31f0352474454864891617180d241b992180f5b474a8a0d65de6a6315c477bc5",
+      "rozmiar": 2390409,
+      "mime": "application/pdf",
+      "odczyt": "odniesienie",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-06b13c0d83a1.md",
+      "ograniczenia_odczytu": "Historyczny raport statystyczny rozpoznany jako odniesienie FAQ, bez pełnego odczytu i bez wyprowadzania wiążących progów niedoreprezentowania lub premii.",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/1/2025-08/EEA%20FM%2021-28%20Regulation%20and%20Annexes%20%282%29.pdf",
+      "tytul": "Regulation on the implementation of the EEA Financial Mechanism 2021–2028 wraz z załącznikami",
+      "strona_pochodzenia": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+      "sekcja": "Q&A: webinar 3 września 2026 r. / KWALIFIKOWALNOŚĆ KOSZTÓW — art. 8.6 przywołany przy wyliczaniu stawek godzinowych",
+      "rola_zrodla": "pomocniczy",
+      "nazwa_zrodlowa": "EEA FM 21-28 Regulation and Annexes (2).pdf",
+      "id": "SRC-998f2468d0c4",
+      "pobrano_at": "2026-11-19T16:55:16.019003+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "9d075933c8ce0bacff5e79182316f83cbd5cccccc01ea40dde75fd564e3711a2",
+          "plik": "01-sources/originals/SRC-998f2468d0c4-regulation-on-the-implementation-of-the-eea-financial-mechanism-20212028-wraz-z-zalac-9d075933c8ce.pdf",
+          "pobrano_at": "2026-11-19T16:55:16.019003+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/1/2025-08/EEA%20FM%2021-28%20Regulation%20and%20Annexes%20%282%29.pdf",
+      "plik": "01-sources/originals/SRC-998f2468d0c4-regulation-on-the-implementation-of-the-eea-financial-mechanism-20212028-wraz-z-zalac-9d075933c8ce.pdf",
+      "sha256": "9d075933c8ce0bacff5e79182316f83cbd5cccccc01ea40dde75fd564e3711a2",
+      "rozmiar": 1285101,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "w_biezacej_paczce": true,
+      "ekstrakt": "01-sources/text/SRC-998f2468d0c4.md",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://www.ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2026/uchwala50_2026.pdf",
+      "tytul": "Uchwała Rady NCN nr 50/2026 z 11 czerwca 2026 r. w sprawie warunków przyznawania środków w konkursie GRIEG Bis",
+      "nazwa_zrodlowa": "uchwala50_2026.pdf",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/ogloszenia/konkursy/grieg-bis",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Odczytany PDF jednoznacznie dotyczy GRIEG Bis w perspektywie 2021–2028. § 1 wskazuje dwa załączniki: ogłoszenie konkursu oraz przewodnik dla wnioskodawców i ekspertów.",
+      "id": "SRC-b168259954fb",
+      "pobrano_at": "2026-11-19T17:03:05.226141+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "600511668eec781ef3f5410bab06586374b7bb2ea593e3d16970782e06cc97bd",
+          "plik": "01-sources/originals/SRC-b168259954fb-uchwala-rady-ncn-nr-50-2026-z-11-czerwca-2026-r-w-sprawie-warunkow-przyznawania-srodk-600511668eec.pdf",
+          "pobrano_at": "2026-11-19T17:03:05.226141+00:00"
+        }
+      ],
+      "url_koncowy": "https://www.ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2026/uchwala50_2026.pdf",
+      "plik": "01-sources/originals/SRC-b168259954fb-uchwala-rady-ncn-nr-50-2026-z-11-czerwca-2026-r-w-sprawie-warunkow-przyznawania-srodk-600511668eec.pdf",
+      "sha256": "600511668eec781ef3f5410bab06586374b7bb2ea593e3d16970782e06cc97bd",
+      "rozmiar": 123164,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-b168259954fb.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://www.ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2026/uchwala50_2026-zal1_ang.pdf",
+      "tytul": "Call for proposals GRIEG BIS — załącznik nr 1 do uchwały nr 50/2026",
+      "nazwa_zrodlowa": "uchwala50_2026-zal1_ang.pdf",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/ogloszenia/konkursy/grieg-bis",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Publiczny, odczytany dokument angielski zawierający warunki konkursu 2026. Strona 1 podaje rozpoczęcie naboru 17 czerwca 2026 o 14:00 CEST i zakończenie 30 września 2026 o 14:00 CEST.",
+      "id": "SRC-8022ce86aefe",
+      "pobrano_at": "2026-11-19T17:03:06.469269+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "816c62e07605847487ea595e582c88212369e972b288a011a6a41b9181402bd0",
+          "plik": "01-sources/originals/SRC-8022ce86aefe-call-for-proposals-grieg-bis-zalacznik-nr-1-do-uchwaly-nr-50-2026-816c62e07605.pdf",
+          "pobrano_at": "2026-11-19T17:03:06.469269+00:00"
+        }
+      ],
+      "url_koncowy": "https://www.ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2026/uchwala50_2026-zal1_ang.pdf",
+      "plik": "01-sources/originals/SRC-8022ce86aefe-call-for-proposals-grieg-bis-zalacznik-nr-1-do-uchwaly-nr-50-2026-816c62e07605.pdf",
+      "sha256": "816c62e07605847487ea595e582c88212369e972b288a011a6a41b9181402bd0",
+      "rozmiar": 2443749,
+      "mime": "application/pdf",
+      "odczyt": "czesciowo-odczytany",
+      "ekstrakt": "01-sources/text/SRC-8022ce86aefe.md",
+      "w_biezacej_paczce": true,
+      "ograniczenia_odczytu": "Notatki ekstraktu s. 1–10 obejmują warunki tekstowe. Nie potwierdzono pełnego odczytu grafik ani identyczności z drugim egzemplarzem ogłoszenia.",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://www.ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2026/uchwala50_2026-zal1_pl.pdf",
+      "tytul": "Ogłoszenie o konkursie GRIEG BIS — załącznik nr 1, wersja polska",
+      "nazwa_zrodlowa": "uchwala50_2026-zal1_pl.pdf",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/ogloszenia/konkursy/grieg-bis",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Odczytana polska wersja warunków tej edycji. NCN zaznacza, że polskie tłumaczenie ma charakter informacyjny, a prawnie wiążąca jest wersja angielska.",
+      "id": "SRC-b785ad3e29a4",
+      "pobrano_at": "2026-11-19T17:03:07.753336+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "c58d281d6ad3e8542becd0c9854923bdddedab51ad4a7f79f8645b7ee39d3cdc",
+          "plik": "01-sources/originals/SRC-b785ad3e29a4-ogloszenie-o-konkursie-grieg-bis-zalacznik-nr-1-wersja-polska-c58d281d6ad3.pdf",
+          "pobrano_at": "2026-11-19T17:03:07.753336+00:00"
+        }
+      ],
+      "url_koncowy": "https://www.ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2026/uchwala50_2026-zal1_pl.pdf",
+      "plik": "01-sources/originals/SRC-b785ad3e29a4-ogloszenie-o-konkursie-grieg-bis-zalacznik-nr-1-wersja-polska-c58d281d6ad3.pdf",
+      "sha256": "c58d281d6ad3e8542becd0c9854923bdddedab51ad4a7f79f8645b7ee39d3cdc",
+      "rozmiar": 2431295,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-b785ad3e29a4.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://www.ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2026/uchwala50_2026-zal2.pdf",
+      "tytul": "Guide for Applicants and Evaluators — GRIEG BIS Call for Proposals — załącznik nr 2",
+      "nazwa_zrodlowa": "uchwala50_2026-zal2.pdf",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/ogloszenia/konkursy/grieg-bis",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Odczytany PDF, 36 stron. Zawiera warunki kwalifikowalności, budżet, stypendia, pomoc publiczną oraz kryteria i punktację oceny w rozdziale 4, w tym dodatkowe punkty w sekcji 4.3.5.",
+      "id": "SRC-fedec17610ed",
+      "pobrano_at": "2026-11-19T17:03:08.542759+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "091f7e4fffc915552578675a09834f3f877e730dc6c024c34cfaef3b1109160a",
+          "plik": "01-sources/originals/SRC-fedec17610ed-guide-for-applicants-and-evaluators-grieg-bis-call-for-proposals-zalacznik-nr-2-091f7e4fffc9.pdf",
+          "pobrano_at": "2026-11-19T17:03:08.542759+00:00"
+        }
+      ],
+      "url_koncowy": "https://www.ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2026/uchwala50_2026-zal2.pdf",
+      "plik": "01-sources/originals/SRC-fedec17610ed-guide-for-applicants-and-evaluators-grieg-bis-call-for-proposals-zalacznik-nr-2-091f7e4fffc9.pdf",
+      "sha256": "091f7e4fffc915552578675a09834f3f877e730dc6c024c34cfaef3b1109160a",
+      "rozmiar": 522575,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-fedec17610ed.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://www.ncn.gov.pl/en/finansowanie-nauki/panele-ncn",
+      "tytul": "NCN Panels",
+      "nazwa_zrodlowa": "panele-ncn",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/ogloszenia/konkursy/grieg-bis",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Odczytany oficjalny słownik paneli głównych i pomocniczych z kodami. Nagłówek obejmuje konkursy ogłaszane od 20 marca 2025; ogłoszenie GRIEG BIS 2026 bezpośrednio wskazuje ten wykaz.",
+      "id": "SRC-6d3ed9c84645",
+      "pobrano_at": "2026-11-19T17:03:09.523609+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "11b13e27acdd227b31f04cabd35d169a4abbf8d2d43ecd807f63df08e3629a11",
+          "plik": "01-sources/originals/SRC-6d3ed9c84645-ncn-panels-11b13e27acdd.html",
+          "pobrano_at": "2026-11-19T17:03:09.523609+00:00"
+        }
+      ],
+      "url_koncowy": "https://www.ncn.gov.pl/en/finansowanie-nauki/panele-ncn",
+      "plik": "01-sources/originals/SRC-6d3ed9c84645-ncn-panels-11b13e27acdd.html",
+      "sha256": "11b13e27acdd227b31f04cabd35d169a4abbf8d2d43ecd807f63df08e3629a11",
+      "rozmiar": 96573,
+      "mime": "text/html",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-6d3ed9c84645.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://www.ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2024/uchwala25_2024-zal1_ang.pdf",
+      "tytul": "Regulations for Awarding NCN Scholarships for NCN-funded Research Projects",
+      "nazwa_zrodlowa": "uchwala25_2024-zal1_ang.pdf",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/ogloszenia/konkursy/grieg-bis",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Odczytany regulamin do uchwały nr 25/2024. Jego zastosowanie do GRIEG BIS potwierdza sekcja 3.5.4.1 przewodnika oraz FAQ; dokument określa m.in. maksymalną kwotę stypendium NCN 5000 zł miesięcznie.",
+      "id": "SRC-2fbfe796de3c",
+      "pobrano_at": "2026-11-19T17:03:10.065753+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "e6c54801dbe5098b9ea45cbf8d40ef65c9c760f9aff5421edddfec738f7bbc4e",
+          "plik": "01-sources/originals/SRC-2fbfe796de3c-regulations-for-awarding-ncn-scholarships-for-ncn-funded-research-projects-e6c54801dbe5.pdf",
+          "pobrano_at": "2026-11-19T17:03:10.065753+00:00"
+        }
+      ],
+      "url_koncowy": "https://www.ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2024/uchwala25_2024-zal1_ang.pdf",
+      "plik": "01-sources/originals/SRC-2fbfe796de3c-regulations-for-awarding-ncn-scholarships-for-ncn-funded-research-projects-e6c54801dbe5.pdf",
+      "sha256": "e6c54801dbe5098b9ea45cbf8d40ef65c9c760f9aff5421edddfec738f7bbc4e",
+      "rozmiar": 177904,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-2fbfe796de3c.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://www.ncn.gov.pl/en/finansowanie-nauki/pomoc-publiczna",
+      "tytul": "State aid",
+      "nazwa_zrodlowa": "pomoc-publiczna",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/ogloszenia/konkursy/grieg-bis",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Odczytane oficjalne zasady oceny występowania pomocy publicznej, deklaracji i wymaganych załączników. Ogłoszenie GRIEG BIS i sekcja 3.5.7 przewodnika potwierdzają zastosowanie tych zasad do konkursu.",
+      "id": "SRC-50c34e7555ee",
+      "pobrano_at": "2026-11-19T17:03:10.588228+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "05ce880c4b9bd1296e89d88bbe1bc7837910503d319832b145581a194434b5d2",
+          "plik": "01-sources/originals/SRC-50c34e7555ee-state-aid-05ce880c4b9b.html",
+          "pobrano_at": "2026-11-19T17:03:10.588228+00:00"
+        }
+      ],
+      "url_koncowy": "https://www.ncn.gov.pl/en/finansowanie-nauki/pomoc-publiczna",
+      "plik": "01-sources/originals/SRC-50c34e7555ee-state-aid-05ce880c4b9b.html",
+      "sha256": "05ce880c4b9bd1296e89d88bbe1bc7837910503d319832b145581a194434b5d2",
+      "rozmiar": 65643,
+      "mime": "text/html",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-50c34e7555ee.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://www.ncn.gov.pl/sites/default/files/pliki/regulaminy/NCN_zasady_wystepowania_pomocy_publicznej_ang.pdf",
+      "tytul": "Rules governing application for state aid",
+      "nazwa_zrodlowa": "NCN_zasady_wystepowania_pomocy_publicznej_ang.pdf",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/en/finansowanie-nauki/pomoc-publiczna",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Odczytany dokument wskazany przez NCN do ustalenia statusu pomocy. Rozróżnia działalność gospodarczą i niegospodarczą oraz wymaga sprawdzenia rozdzielenia ich kosztów, finansowania i przychodów.",
+      "id": "SRC-31722d6918e8",
+      "pobrano_at": "2026-11-19T17:03:10.957531+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "d5f1dc13f518eae32953493e34285896fba6d9aed12b753396909620dceb47c0",
+          "plik": "01-sources/originals/SRC-31722d6918e8-rules-governing-application-for-state-aid-d5f1dc13f518.pdf",
+          "pobrano_at": "2026-11-19T17:03:10.957531+00:00"
+        }
+      ],
+      "url_koncowy": "https://www.ncn.gov.pl/sites/default/files/pliki/regulaminy/NCN_zasady_wystepowania_pomocy_publicznej_ang.pdf",
+      "plik": "01-sources/originals/SRC-31722d6918e8-rules-governing-application-for-state-aid-d5f1dc13f518.pdf",
+      "sha256": "d5f1dc13f518eae32953493e34285896fba6d9aed12b753396909620dceb47c0",
+      "rozmiar": 125051,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-31722d6918e8.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://www.ncn.gov.pl/sites/default/files/pliki/rozporzadzenia-ministra/rozporzadzenie-pomoc-publiczna-zmiana-2015.pdf",
+      "tytul": "Rozporządzenie MNiSW z 9 września 2015 r. w sprawie warunków i trybu udzielania pomocy publicznej za pośrednictwem NCN",
+      "nazwa_zrodlowa": "rozporzadzenie-pomoc-publiczna-zmiana-2015.pdf",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/en/finansowanie-nauki/pomoc-publiczna",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Odczytany akt wskazany w dokumentacji GRIEG BIS. Jest to publikacja pierwotna z 2015 r.; strona NCN odwołuje się również do tekstu jednolitego i późniejszych zmian, więc sam PDF nie dokumentuje wszystkich zmian.",
+      "id": "SRC-42cbe6768d1f",
+      "pobrano_at": "2026-11-19T17:03:11.475279+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "1b69bbdfcdee9cebeeb59536c3bbb3fa778a3155f8003cf1f4ce3761c829945d",
+          "plik": "01-sources/originals/SRC-42cbe6768d1f-rozporzadzenie-mnisw-z-9-wrzesnia-2015-r-w-sprawie-warunkow-i-trybu-udzielania-pomocy-1b69bbdfcdee.pdf",
+          "pobrano_at": "2026-11-19T17:03:11.475279+00:00"
+        }
+      ],
+      "url_koncowy": "https://www.ncn.gov.pl/sites/default/files/pliki/rozporzadzenia-ministra/rozporzadzenie-pomoc-publiczna-zmiana-2015.pdf",
+      "plik": "01-sources/originals/SRC-42cbe6768d1f-rozporzadzenie-mnisw-z-9-wrzesnia-2015-r-w-sprawie-warunkow-i-trybu-udzielania-pomocy-1b69bbdfcdee.pdf",
+      "sha256": "1b69bbdfcdee9cebeeb59536c3bbb3fa778a3155f8003cf1f4ce3761c829945d",
+      "rozmiar": 489788,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-42cbe6768d1f.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/1/2026-11/guideline-for-research-and-innovation-programmes_13.pdf",
+      "tytul": "Guideline for Research and Innovation Programmes — Programme Area 03, EEA and Norwegian Financial Mechanisms 2021–2028",
+      "nazwa_zrodlowa": "guideline-for-research-and-innovation-programmes_13.pdf",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/ogloszenia/konkursy/grieg-bis",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Bezpośredni PDF otwarty z ogłoszenia NCN, 29 stron. Potwierdzono perspektywę 2021–2028 i przyjęcie 18 lipca 2025; zawiera zasady oceny, umów, raportowania i finansowania oraz relację do regulacji i umowy programu.",
+      "id": "SRC-7943be12b0bb",
+      "pobrano_at": "2026-11-19T17:03:11.876668+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "2e1c276d9379e63ac4da3e527375f473b4881bb8b7995cda00212aedd2a8206b",
+          "plik": "01-sources/originals/SRC-7943be12b0bb-guideline-for-research-and-innovation-programmes-programme-area-03-eea-and-norwegian--2e1c276d9379.pdf",
+          "pobrano_at": "2026-11-19T17:03:11.876668+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/1/2026-11/guideline-for-research-and-innovation-programmes_13.pdf",
+      "plik": "01-sources/originals/SRC-7943be12b0bb-guideline-for-research-and-innovation-programmes-programme-area-03-eea-and-norwegian--2e1c276d9379.pdf",
+      "sha256": "2e1c276d9379e63ac4da3e527375f473b4881bb8b7995cda00212aedd2a8206b",
+      "rozmiar": 846814,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-7943be12b0bb.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/group/18/2026-04/programme-agreement-pl-basic-research-wersja-pl.docx",
+      "tytul": "Programme agreement PL Basic Research — wersja polska",
+      "nazwa_zrodlowa": "programme-agreement-pl-basic-research-wersja-pl.docx",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/ogloszenia/konkursy/grieg-bis",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Dokładny odsyłacz uzyskany przez otwarcie pozycji Programme Agreement w ogłoszeniu NCN. Serwer zwrócił format DOCX, którego narzędzie nie odczytało; treść i kompletność załączników tej polskiej wersji pozostają niezweryfikowane.",
+      "id": "SRC-9ec9fd39f2f7",
+      "pobrano_at": "2026-11-19T17:03:12.244983+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "d773d7dc6a4497144f408373fd44458b4b8772a14aeef0a088682aadf074ece9",
+          "plik": "01-sources/originals/SRC-9ec9fd39f2f7-programme-agreement-pl-basic-research-wersja-polska-d773d7dc6a44.docx",
+          "pobrano_at": "2026-11-19T17:03:12.244983+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/group/18/2026-04/programme-agreement-pl-basic-research-wersja-pl.docx",
+      "plik": "01-sources/originals/SRC-9ec9fd39f2f7-programme-agreement-pl-basic-research-wersja-polska-d773d7dc6a44.docx",
+      "sha256": "d773d7dc6a4497144f408373fd44458b4b8772a14aeef0a088682aadf074ece9",
+      "rozmiar": 74522,
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "odczyt": "czesciowo-odczytany",
+      "ekstrakt": "01-sources/text/SRC-9ec9fd39f2f7.md",
+      "w_biezacej_paczce": true,
+      "ograniczenia_odczytu": "Wykorzystano tekst umowy i załączników I–II z ekstraktu DOCX. Zachowano rozbite wyrazy i różnice wobec EN; scalenia tabel i część przypisów niepotwierdzone.",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eeagrants.org/sites/default/files/programme-agreement-pl-basic-research.pdf",
+      "tytul": "Programme Agreement PL-Basic Research — EEA Financial Mechanism 2021–2028, wraz z Annex I i Annex II",
+      "nazwa_zrodlowa": "programme-agreement-pl-basic-research.pdf",
+      "strona_pochodzenia": "https://eeagrants.org/sites/default/files/programme-agreement-pl-basic-research.pdf",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Odczytano angielską umowę z załącznikami I i II: wskaźnikami, zasadami operacyjnymi i warunkami konkursu GRIEG-Bis. Potwierdzono właściwą perspektywę; nie ustalono numeru rewizji tego pliku.",
+      "id": "SRC-e6de018c9082",
+      "pobrano_at": "2026-11-19T17:03:12.814173+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "de4ba82d2ea3c0b964ab264ec37f51a76250582c15684e5442e56087754b4382",
+          "plik": "01-sources/originals/SRC-e6de018c9082-programme-agreement-pl-basic-research-eea-financial-mechanism-20212028-wraz-z-annex-i-de4ba82d2ea3.pdf",
+          "pobrano_at": "2026-11-19T17:03:12.814173+00:00"
+        }
+      ],
+      "url_koncowy": "https://eeagrants.org/sites/default/files/programme-agreement-pl-basic-research.pdf",
+      "plik": "01-sources/originals/SRC-e6de018c9082-programme-agreement-pl-basic-research-eea-financial-mechanism-20212028-wraz-z-annex-i-de4ba82d2ea3.pdf",
+      "sha256": "de4ba82d2ea3c0b964ab264ec37f51a76250582c15684e5442e56087754b4382",
+      "rozmiar": 164093,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-e6de018c9082.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://www.ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+      "tytul": "Najczęściej zadawane pytania (FAQ): GRIEG and C&C Kick-off",
+      "nazwa_zrodlowa": "grieg-kickoff-faq",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/ogloszenia/konkursy/grieg-bis",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Odczytano odpowiedzi po webinarach 8 lipca i 3 września 2026. Wyjaśniają punktację za niedoreprezentowanie płci, stypendia i pomoc publiczną. Wrześniowe odpowiedzi wskazują raport opisany jako NCN 2011–2025.",
+      "id": "SRC-95e8c1bc83c0",
+      "pobrano_at": "2026-11-19T17:03:13.608454+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "916111f054c5fe0de44e37dbbb13000672f9e8cf832e65d8bb62ae7233226516",
+          "plik": "01-sources/originals/SRC-95e8c1bc83c0-najczesciej-zadawane-pytania-faq-grieg-and-c-c-kick-off-916111f054c5.html",
+          "pobrano_at": "2026-11-19T17:03:13.608454+00:00"
+        }
+      ],
+      "url_koncowy": "https://www.ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+      "plik": "01-sources/originals/SRC-95e8c1bc83c0-najczesciej-zadawane-pytania-faq-grieg-and-c-c-kick-off-916111f054c5.html",
+      "sha256": "916111f054c5fe0de44e37dbbb13000672f9e8cf832e65d8bb62ae7233226516",
+      "rozmiar": 176828,
+      "mime": "text/html",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-95e8c1bc83c0.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2026/uchwala18_2026.pdf",
+      "tytul": "Uchwała Rady NCN nr 18/2026 z 12 lutego 2026 r. w sprawie zmiany Regulaminu przyznawania środków na realizację zadań finansowanych przez Narodowe Centrum Nauki w zakresie projektów badawczych",
+      "nazwa_zrodlowa": "uchwala18_2026.pdf",
+      "strona_pochodzenia": "https://ncn.gov.pl/index.php/o-ncn/akty-prawne",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Poszukiwana uchwała. Jej § 2 wskazuje, że załącznik zawiera regulamin uwzględniający wprowadzone zmiany.",
+      "id": "SRC-ecbe5df4e1b1",
+      "pobrano_at": "2026-11-19T17:08:16.440284+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "cfe7537c67528ed9f9de8fff47014de3f7678088917f5ea89e7169911c471c1b",
+          "plik": "01-sources/originals/SRC-ecbe5df4e1b1-uchwala-rady-ncn-nr-18-2026-z-12-lutego-2026-r-w-sprawie-zmiany-regulaminu-przyznawan-cfe7537c6752.pdf",
+          "pobrano_at": "2026-11-19T17:08:16.440284+00:00"
+        }
+      ],
+      "url_koncowy": "https://ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2026/uchwala18_2026.pdf",
+      "plik": "01-sources/originals/SRC-ecbe5df4e1b1-uchwala-rady-ncn-nr-18-2026-z-12-lutego-2026-r-w-sprawie-zmiany-regulaminu-przyznawan-cfe7537c6752.pdf",
+      "sha256": "cfe7537c67528ed9f9de8fff47014de3f7678088917f5ea89e7169911c471c1b",
+      "rozmiar": 131901,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-ecbe5df4e1b1.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2026/uchwala18_2026-zal1.pdf",
+      "tytul": "Regulamin przyznawania środków na realizację zadań finansowanych przez Narodowe Centrum Nauki w zakresie projektów badawczych — załącznik do uchwały nr 18/2026",
+      "nazwa_zrodlowa": "uchwala18_2026-zal1.pdf",
+      "strona_pochodzenia": "https://ncn.gov.pl/index.php/o-ncn/akty-prawne",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Pełny regulamin wraz z załącznikami dotyczącymi oceny i kosztów. Rozdział III zawiera ograniczenia, w tym limit podstawowy w § 8, zwiększenie limitu w § 9, wyłączenia w § 10 oraz definicje w przypisach. FAQ GRIEG BIS wskazuje zastosowanie § 9 lit. b.",
+      "id": "SRC-fb9d52cd22d7",
+      "pobrano_at": "2026-11-19T17:08:17.219608+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "07056391e705c184ac33161678b5a50e258c30dae32500f612bb481b7661d17c",
+          "plik": "01-sources/originals/SRC-fb9d52cd22d7-regulamin-przyznawania-srodkow-na-realizacje-zadan-finansowanych-przez-narodowe-centr-07056391e705.pdf",
+          "pobrano_at": "2026-11-19T17:08:17.219608+00:00"
+        }
+      ],
+      "url_koncowy": "https://ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2026/uchwala18_2026-zal1.pdf",
+      "plik": "01-sources/originals/SRC-fb9d52cd22d7-regulamin-przyznawania-srodkow-na-realizacje-zadan-finansowanych-przez-narodowe-centr-07056391e705.pdf",
+      "sha256": "07056391e705c184ac33161678b5a50e258c30dae32500f612bb481b7661d17c",
+      "rozmiar": 829736,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-fb9d52cd22d7.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eli.gov.pl/api/acts/DU/2022/1696/text.pdf",
+      "tytul": "Obwieszczenie Ministra Edukacji i Nauki z 12 lipca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia w sprawie warunków i trybu udzielania pomocy publicznej za pośrednictwem Narodowego Centrum Nauki — Dz.U. 2022 poz. 1696",
+      "nazwa_zrodlowa": "text.pdf",
+      "strona_pochodzenia": "https://eli.gov.pl/api/acts/DU/2022/1696/text.pdf",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Dokładnie wskazany brakujący tekst jednolity. Obejmuje rozporządzenie z 2015 r. ze zmianą z 25 maja 2021 r.; stanowi podstawę porównania kolejnych wersji.",
+      "id": "SRC-563fdd7aaf2e",
+      "pobrano_at": "2026-11-19T17:08:17.729447+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "20d33c288dc2df90c5bf111e7a5d444708e6f994b0a5e9267fe3e3b78d68797f",
+          "plik": "01-sources/originals/SRC-563fdd7aaf2e-obwieszczenie-ministra-edukacji-i-nauki-z-12-lipca-2022-r-w-sprawie-ogloszenia-jednol-20d33c288dc2.pdf",
+          "pobrano_at": "2026-11-19T17:08:17.729447+00:00"
+        }
+      ],
+      "url_koncowy": "https://eli.gov.pl/api/acts/DU/2022/1696/text.pdf",
+      "plik": "01-sources/originals/SRC-563fdd7aaf2e-obwieszczenie-ministra-edukacji-i-nauki-z-12-lipca-2022-r-w-sprawie-ogloszenia-jednol-20d33c288dc2.pdf",
+      "sha256": "20d33c288dc2df90c5bf111e7a5d444708e6f994b0a5e9267fe3e3b78d68797f",
+      "rozmiar": 387060,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-563fdd7aaf2e.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eli.gov.pl/eli/DU/2023/2638/ogl/pol/pdf",
+      "tytul": "Rozporządzenie Ministra Edukacji i Nauki z 4 grudnia 2023 r. zmieniające rozporządzenie w sprawie warunków i trybu udzielania pomocy publicznej za pośrednictwem Narodowego Centrum Nauki — Dz.U. 2023 poz. 2638",
+      "nazwa_zrodlowa": "pdf",
+      "strona_pochodzenia": "https://eli.gov.pl/eli/DU/2023/2638/ogl/pol/pdf",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Zmiana późniejsza niż tekst jednolity z 2022 r.: dodaje uproszczoną metodę obliczania określonych kosztów w § 12 i podwyższa próg indywidualnej notyfikacji w § 14 do 55 mln EUR. Weszła w życie 20 grudnia 2023 r.",
+      "id": "SRC-95af3b6d519c",
+      "pobrano_at": "2026-11-19T17:08:18.172087+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "f67766cfde494e5cb4540c9c716b1e10c0d26d0c8600d1e0339781262012820e",
+          "plik": "01-sources/originals/SRC-95af3b6d519c-rozporzadzenie-ministra-edukacji-i-nauki-z-4-grudnia-2023-r-zmieniajace-rozporzadzeni-f67766cfde49.pdf",
+          "pobrano_at": "2026-11-19T17:08:18.172087+00:00"
+        }
+      ],
+      "url_koncowy": "https://eli.gov.pl/api/acts/DU/2023/2638/text.pdf",
+      "plik": "01-sources/originals/SRC-95af3b6d519c-rozporzadzenie-ministra-edukacji-i-nauki-z-4-grudnia-2023-r-zmieniajace-rozporzadzeni-f67766cfde49.pdf",
+      "sha256": "f67766cfde494e5cb4540c9c716b1e10c0d26d0c8600d1e0339781262012820e",
+      "rozmiar": 183158,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-95af3b6d519c.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://eli.gov.pl/api/acts/DU/2025/185/text/O/D20250185.pdf",
+      "tytul": "Obwieszczenie Ministra Nauki i Szkolnictwa Wyższego z 4 lutego 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia w sprawie warunków i trybu udzielania pomocy publicznej za pośrednictwem Narodowego Centrum Nauki — Dz.U. 2025 poz. 185",
+      "nazwa_zrodlowa": "D20250185.pdf",
+      "strona_pochodzenia": "https://eli.gov.pl/eli/DU/2025/185/ogl",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Nowszy oficjalny tekst jednolity, oznaczony w ELI jako obowiązujący. Wyraźnie scala Dz.U. 2022 poz. 1696 ze zmianami z 2023 r. poz. 2638 i z 2024 r. poz. 753.",
+      "id": "SRC-4a764829d94b",
+      "pobrano_at": "2026-11-19T17:08:18.840384+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "66fac3851d7ae24854499a15e3989671b742bdbbbd5c87f17197e674cb281882",
+          "plik": "01-sources/originals/SRC-4a764829d94b-obwieszczenie-ministra-nauki-i-szkolnictwa-wyzszego-z-4-lutego-2025-r-w-sprawie-oglos-66fac3851d7a.pdf",
+          "pobrano_at": "2026-11-19T17:08:18.840384+00:00"
+        }
+      ],
+      "url_koncowy": "https://eli.gov.pl/api/acts/DU/2025/185/text/O/D20250185.pdf",
+      "plik": "01-sources/originals/SRC-4a764829d94b-obwieszczenie-ministra-nauki-i-szkolnictwa-wyzszego-z-4-lutego-2025-r-w-sprawie-oglos-66fac3851d7a.pdf",
+      "sha256": "66fac3851d7ae24854499a15e3989671b742bdbbbd5c87f17197e674cb281882",
+      "rozmiar": 197895,
+      "mime": "application/pdf",
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-4a764829d94b.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "url": "https://www.ncn.gov.pl/sites/default/files/pliki/regulaminy/pomoc_publiczna_1_formularz_informacji_pl_eng.xlsx",
+      "tytul": "Formularz informacji przedstawianych przy ubieganiu się o pomoc inną niż pomoc w rolnictwie lub rybołówstwie, pomoc de minimis lub pomoc de minimis w rolnictwie i rybołówstwie",
+      "nazwa_zrodlowa": "pomoc_publiczna_1_formularz_informacji_pl_eng.xlsx",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/en/finansowanie-nauki/pomoc-publiczna",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "podstawowy",
+      "uzasadnienie": "Oficjalny wzór XLSX odpowiadający załącznikowi wskazanemu na s. 3 formularza GRIEG BIS.",
+      "id": "SRC-77d2ca5716c2",
+      "pobrano_at": "2026-11-20T22:10:27.653542+00:00",
+      "status": "pobrany",
+      "wersje": [
+        {
+          "sha256": "ca5ba1e2aaa322087ec266bf66276f626f33761bd67e6e204d539bd6242bc28e",
+          "plik": "01-sources/originals/SRC-77d2ca5716c2-formularz-informacji-przedstawianych-przy-ubieganiu-sie-o-pomoc-inna-niz-pomoc-w-roln-ca5ba1e2aaa3.xlsx",
+          "pobrano_at": "2026-11-20T22:10:27.653542+00:00"
+        }
+      ],
+      "url_koncowy": "https://www.ncn.gov.pl/sites/default/files/pliki/regulaminy/pomoc_publiczna_1_formularz_informacji_pl_eng.xlsx",
+      "plik": "01-sources/originals/SRC-77d2ca5716c2-formularz-informacji-przedstawianych-przy-ubieganiu-sie-o-pomoc-inna-niz-pomoc-w-roln-ca5ba1e2aaa3.xlsx",
+      "sha256": "ca5ba1e2aaa322087ec266bf66276f626f33761bd67e6e204d539bd6242bc28e",
+      "rozmiar": 153918,
+      "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "odczyt": "czesciowo-odczytany",
+      "ekstrakt": "01-sources/text/SRC-77d2ca5716c2.md",
+      "w_biezacej_paczce": true,
+      "ograniczenia_odczytu": "Uwzględniono obie części: EN A–G, początek PL i kontynuację PL, słowniki oraz lokalizacje komórek. Nie sprawdzono formuł, walidacji, ochrony, scaleń, układu obróconej E.5 ani zawartości trzeciego arkusza. Nazwa arkusza kontynuacji PL nie występuje w notatce. Nie potwierdzono wersji publikacyjnej; zachowano m.in. sprzeczne EN/PL B.6.g.",
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "id": "SRC-c16cabe58db4",
+      "tytul": "Oświadczenie o nieotrzymaniu pomocy publicznej na wnioskowane koszty kwalifikowalne",
+      "url": "https://www.ncn.gov.pl/sites/default/files/pliki/regulaminy/pomoc_publiczna_3_oswiadczenie_nieotrzymanie_pomocy_pl_ang.doc",
+      "nazwa_zrodlowa": "pomoc_publiczna_3_oswiadczenie_nieotrzymanie_pomocy_pl_ang.doc",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/en/finansowanie-nauki/pomoc-publiczna",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "pomocniczy",
+      "uzasadnienie": "Wzór załącznika do pomocy publicznej wskazany na s. 3–4 formularza GRIEG BIS.",
+      "pobrano_at": "2026-11-20T22:10:27.977095+00:00",
+      "status": "pobrany",
+      "plik": "01-sources/originals/SRC-c16cabe58db4-oswiadczenie-o-nieotrzymaniu-pomocy-publicznej-na-wnioskowane-koszty-kwalifikowalne-19b3d97fe7a9.doc",
+      "sha256": "19b3d97fe7a93f9159d94de8eae588668d8639cd0023cc5059a6f129f74d7437",
+      "rozmiar": 40448,
+      "mime": "application/msword",
+      "wersje": [
+        {
+          "sha256": "19b3d97fe7a93f9159d94de8eae588668d8639cd0023cc5059a6f129f74d7437",
+          "plik": "01-sources/originals/SRC-c16cabe58db4-oswiadczenie-o-nieotrzymaniu-pomocy-publicznej-na-wnioskowane-koszty-kwalifikowalne-19b3d97fe7a9.doc",
+          "pobrano_at": "2026-11-20T22:10:27.977095+00:00"
+        }
+      ],
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-c16cabe58db4.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "id": "SRC-143ad482e11e",
+      "tytul": "Oświadczenie o kwalifikowalności podatku VAT",
+      "url": "https://www.ncn.gov.pl/sites/default/files/pliki/regulaminy/pomoc_publiczna_4_oswiadczenie_kwalifikowalnosc_vat_pl_ang.doc",
+      "nazwa_zrodlowa": "pomoc_publiczna_4_oswiadczenie_kwalifikowalnosc_vat_pl_ang.doc",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/en/finansowanie-nauki/pomoc-publiczna",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "pomocniczy",
+      "uzasadnienie": "Wzór załącznika do pomocy publicznej wskazany na s. 3–4 formularza GRIEG BIS.",
+      "pobrano_at": "2026-11-20T22:10:28.155751+00:00",
+      "status": "pobrany",
+      "plik": "01-sources/originals/SRC-143ad482e11e-oswiadczenie-o-kwalifikowalnosci-podatku-vat-ed46f62c1f08.doc",
+      "sha256": "ed46f62c1f08b019dc598e3dd05b0e21c3a5d5d81de17dee602009a463eadd61",
+      "rozmiar": 47104,
+      "mime": "application/msword",
+      "wersje": [
+        {
+          "sha256": "ed46f62c1f08b019dc598e3dd05b0e21c3a5d5d81de17dee602009a463eadd61",
+          "plik": "01-sources/originals/SRC-143ad482e11e-oswiadczenie-o-kwalifikowalnosci-podatku-vat-ed46f62c1f08.doc",
+          "pobrano_at": "2026-11-20T22:10:28.155751+00:00"
+        }
+      ],
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-143ad482e11e.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "id": "SRC-b93bead2f52c",
+      "tytul": "Oświadczenie o braku okoliczności wyłączających udzielenie pomocy publicznej",
+      "url": "https://www.ncn.gov.pl/sites/default/files/pliki/regulaminy/pomoc_publiczna_5_oswiadczenie_okolicznosci_wylaczajace_pl_eng.doc",
+      "nazwa_zrodlowa": "pomoc_publiczna_5_oswiadczenie_okolicznosci_wylaczajace_pl_eng.doc",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/en/finansowanie-nauki/pomoc-publiczna",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "pomocniczy",
+      "uzasadnienie": "Wzór załącznika do pomocy publicznej wskazany na s. 3–4 formularza GRIEG BIS.",
+      "pobrano_at": "2026-11-20T22:10:28.347339+00:00",
+      "status": "pobrany",
+      "plik": "01-sources/originals/SRC-b93bead2f52c-oswiadczenie-o-braku-okolicznosci-wylaczajacych-udzielenie-pomocy-publicznej-na-reali-862118562259.doc",
+      "sha256": "8621185622592329714965910e1bf0d4e3d70745e1727437309927f976ed3bc4",
+      "rozmiar": 49664,
+      "mime": "application/msword",
+      "wersje": [
+        {
+          "sha256": "8621185622592329714965910e1bf0d4e3d70745e1727437309927f976ed3bc4",
+          "plik": "01-sources/originals/SRC-b93bead2f52c-oswiadczenie-o-braku-okolicznosci-wylaczajacych-udzielenie-pomocy-publicznej-na-reali-862118562259.doc",
+          "pobrano_at": "2026-11-20T22:10:28.347339+00:00"
+        }
+      ],
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-b93bead2f52c.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "id": "SRC-f52b87768af9",
+      "tytul": "Informacja dotycząca amortyzacji aparatury wraz z podaniem stawek amortyzacyjnych",
+      "url": "https://www.ncn.gov.pl/sites/default/files/pliki/regulaminy/pomoc_publiczna_6_informacja_amortyzacja_pl_ang.doc",
+      "nazwa_zrodlowa": "pomoc_publiczna_6_informacja_amortyzacja_pl_ang.doc",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/en/finansowanie-nauki/pomoc-publiczna",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "pomocniczy",
+      "uzasadnienie": "Wzór załącznika do pomocy publicznej wskazany na s. 3–4 formularza GRIEG BIS.",
+      "pobrano_at": "2026-11-20T22:10:28.564278+00:00",
+      "status": "pobrany",
+      "plik": "01-sources/originals/SRC-f52b87768af9-informacja-dotyczaca-amortyzacji-aparatury-wraz-z-podaniem-stawek-amortyzacyjnych-72cdb4fa5d62.doc",
+      "sha256": "72cdb4fa5d628e946b63c713c7a5df855ced51ee527e0481aac5bdda835d8f4d",
+      "rozmiar": 45568,
+      "mime": "application/msword",
+      "wersje": [
+        {
+          "sha256": "72cdb4fa5d628e946b63c713c7a5df855ced51ee527e0481aac5bdda835d8f4d",
+          "plik": "01-sources/originals/SRC-f52b87768af9-informacja-dotyczaca-amortyzacji-aparatury-wraz-z-podaniem-stawek-amortyzacyjnych-72cdb4fa5d62.doc",
+          "pobrano_at": "2026-11-20T22:10:28.564278+00:00"
+        }
+      ],
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-f52b87768af9.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    },
+    {
+      "id": "SRC-4c88a09e7e9b",
+      "tytul": "Oświadczenie dotyczące współpracy przedsiębiorstwa z organizacją prowadzącą badania",
+      "url": "https://www.ncn.gov.pl/sites/default/files/pliki/regulaminy/pomoc_publiczna_7_oswiadczenie_wspolpraca_z_jednostka_pl_ang.doc",
+      "nazwa_zrodlowa": "pomoc_publiczna_7_oswiadczenie_wspolpraca_z_jednostka_pl_ang.doc",
+      "strona_pochodzenia": "https://www.ncn.gov.pl/en/finansowanie-nauki/pomoc-publiczna",
+      "sekcja": "Dokumentacja uzupełniona przez AI",
+      "uzupelniony_przez_ai": true,
+      "rola_zrodla": "pomocniczy",
+      "uzasadnienie": "Wzór załącznika do pomocy publicznej wskazany na s. 3–4 formularza GRIEG BIS.",
+      "pobrano_at": "2026-11-20T22:10:28.807339+00:00",
+      "status": "pobrany",
+      "plik": "01-sources/originals/SRC-4c88a09e7e9b-oswiadczenie-dotyczace-wspolpracy-przedsiebiorstwa-z-organizacja-prowadzaca-badania-o-f24886698230.doc",
+      "sha256": "f248866982306c668e32802e6e602fb722eb2f47e7bb81376252856ac3c43947",
+      "rozmiar": 59392,
+      "mime": "application/msword",
+      "wersje": [
+        {
+          "sha256": "f248866982306c668e32802e6e602fb722eb2f47e7bb81376252856ac3c43947",
+          "plik": "01-sources/originals/SRC-4c88a09e7e9b-oswiadczenie-dotyczace-wspolpracy-przedsiebiorstwa-z-organizacja-prowadzaca-badania-o-f24886698230.doc",
+          "pobrano_at": "2026-11-20T22:10:28.807339+00:00"
+        }
+      ],
+      "odczyt": "odczytany",
+      "ekstrakt": "01-sources/text/SRC-4c88a09e7e9b.md",
+      "w_biezacej_paczce": true,
+      "oryginal_w_pakiecie": false
+    }
+  ],
+  "linki_do_sprawdzenia": [],
+  "rozpoznanie_ai": {
+    "schema_version": 1,
+    "url": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+    "tytul": "Konkurs GRIEG BIS w programie „Badania Podstawowe”, nabór nr 1.1 (2026)",
+    "podstawa_tytulu": "Nazwę konkursu podano w tytule i treści strony. Program, numer naboru i datę publikacji podano w sekcji „Szczegóły naboru”.",
+    "data_przegladu": "2026-11-19T16:52:13.101534+00:00",
+    "odwiedzone_podstrony": [
+      "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "https://eeagrants.org/pl/poland/programmes/basic-research/news/new-materials-applicants-basic-research-programme-calls",
+      "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq"
+    ],
+    "kompletne": true,
+    "sprawdzone_sekcje": [
+      "Uprawnieni wnioskodawcy",
+      "Szczegóły naboru",
+      "Partnerstwa",
+      "Do pobrania",
+      "Powiązane treści",
+      "Odpowiedzi na najczęściej zadawane pytania",
+      "Materiały",
+      "Powiązane",
+      "Q&A: webinar 8 lipca 2026 r. / LIMITY DOTYCZĄCE LICZBY WNIOSKÓW",
+      "Q&A: webinar 8 lipca 2026 r. / WSPÓŁPRACA BILATERALNA/PARTNERZY",
+      "Q&A: webinar 8 lipca 2026 r. / WYMOGI FORMALNE/OCENA/KWESTIE MERYTORYCZNE",
+      "Q&A: webinar 8 lipca 2026 r. / INTERDYSCYPLINARNOŚĆ",
+      "Q&A: webinar 8 lipca 2026 r. / PRIORYTETY TEMATYCZNE",
+      "Q&A: webinar 8 lipca 2026 r. / KWALIFIKOWALNOŚĆ KOSZTÓW",
+      "Q&A: webinar 3 września 2026 r. / WSPÓŁPRACA BILATERALNA",
+      "Q&A: webinar 3 września 2026 r. / WYMOGI FORMALNE/OCENA/KWESTIE MERYTORYCZNE",
+      "Q&A: webinar 3 września 2026 r. / KWALIFIKOWALNOŚĆ KOSZTÓW",
+      "Q&A: webinar 3 września 2026 r. / INNE"
+    ],
+    "dokumenty": [
+      {
+        "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/1-call-text_37.pdf",
+        "tytul": "1. Call text",
+        "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+        "sekcja": "Do pobrania",
+        "rola_zrodla": "podstawowy"
+      },
+      {
+        "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/2-call-text-in-polish_37.pdf",
+        "tytul": "2. Call text in Polish",
+        "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+        "sekcja": "Do pobrania",
+        "rola_zrodla": "podstawowy"
+      },
+      {
+        "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/3-guide-for-applicants-and-evaluators_16.pdf",
+        "tytul": "3. Guide for Applicants and Evaluators",
+        "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+        "sekcja": "Do pobrania",
+        "rola_zrodla": "podstawowy"
+      },
+      {
+        "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/4-application-form_16.pdf",
+        "tytul": "4. Application form",
+        "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+        "sekcja": "Do pobrania",
+        "rola_zrodla": "podstawowy"
+      },
+      {
+        "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/5-partnership-agreement-template_19.docx",
+        "tytul": "5. Partnership agreement template",
+        "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+        "sekcja": "Do pobrania",
+        "rola_zrodla": "podstawowy"
+      },
+      {
+        "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/6-letter-of-intent-template_19.docx",
+        "tytul": "6. Letter of Intent template",
+        "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+        "sekcja": "Do pobrania",
+        "rola_zrodla": "podstawowy"
+      },
+      {
+        "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/12-guidelines-for-applicants-to-complete-the-ethics-issues-form-in-the-research-project_19.pdf",
+        "tytul": "12. Guidelines for applicants to complete the Ethics Issues form in the research project",
+        "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+        "sekcja": "Do pobrania",
+        "rola_zrodla": "podstawowy"
+      },
+      {
+        "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/11-guidelines-for-applicants-to-complete-the-data-management-plan-form-in-the-research-project_19.pdf",
+        "tytul": "11. Guidelines for applicants to complete the Data Management Plan form in the research project",
+        "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+        "sekcja": "Do pobrania",
+        "rola_zrodla": "podstawowy"
+      },
+      {
+        "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/13-code-of-the-national-science-centre-on-research-integrity-and-applying-for-research-funding_19.pdf",
+        "tytul": "13. Code of the National Science Centre on research integrity and applying for research funding",
+        "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+        "sekcja": "Do pobrania",
+        "rola_zrodla": "pomocniczy"
+      },
+      {
+        "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/14-proposal-submission-procedure_19.pdf",
+        "tytul": "14. Proposal submission procedure",
+        "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+        "sekcja": "Do pobrania",
+        "rola_zrodla": "podstawowy"
+      },
+      {
+        "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/15-expert-teams-of-the-national-science-centre-formation-and-appointing_19.pdf",
+        "tytul": "15. Expert Teams of the National Science Centre – formation and appointing",
+        "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+        "sekcja": "Do pobrania",
+        "rola_zrodla": "pomocniczy"
+      },
+      {
+        "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/links_16.docx",
+        "tytul": "Links",
+        "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+        "sekcja": "Do pobrania",
+        "rola_zrodla": "pomocniczy"
+      },
+      {
+        "url": "https://eeagrants.org/sites/default/files/group/18/2026-07/zfn_webinar_08-07-2026-1.pdf",
+        "tytul": "Prezentacja z webinaru dla konkursów GRIEG BIS i C&C Kick-off (8 lipca 2026 r.)",
+        "strona_pochodzenia": "https://eeagrants.org/pl/poland/programmes/basic-research/news/new-materials-applicants-basic-research-programme-calls",
+        "sekcja": "Materiały",
+        "rola_zrodla": "pomocniczy"
+      },
+      {
+        "url": "https://www.ncn.gov.pl/sites/default/files/pliki/raporty/ncn-2011-2015-rozklad-plci.pdf",
+        "tytul": "Raport NCN o rozkładzie płci przywołany w FAQ (statystyki poglądowe)",
+        "strona_pochodzenia": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+        "sekcja": "Q&A: webinar 3 września 2026 r. / WYMOGI FORMALNE/OCENA/KWESTIE MERYTORYCZNE",
+        "rola_zrodla": "pomocniczy"
+      },
+      {
+        "url": "https://eeagrants.org/sites/default/files/group/1/2025-08/EEA%20FM%2021-28%20Regulation%20and%20Annexes%20%282%29.pdf",
+        "tytul": "Regulation on the implementation of the EEA Financial Mechanism 2021–2028 wraz z załącznikami",
+        "strona_pochodzenia": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+        "sekcja": "Q&A: webinar 3 września 2026 r. / KWALIFIKOWALNOŚĆ KOSZTÓW — art. 8.6 przywołany przy wyliczaniu stawek godzinowych",
+        "rola_zrodla": "pomocniczy"
+      }
+    ],
+    "pozostale_linki": [
+      {
+        "url": "https://osf.opi.org.pl",
+        "status": "informacja",
+        "uzasadnienie": "Strona naboru wskazuje ten adres jako miejsce składania wniosków w systemie OSF."
+      },
+      {
+        "url": "https://eeagrants.org/en/fmo/areas-work/research-and-innovation",
+        "status": "informacja",
+        "uzasadnienie": "Odnośnik wskazuje ogólny obszar tematyczny „Badania i innowacje”."
+      },
+      {
+        "url": "https://eeagrants.org/pl/poland/programmes/basic-research/pl-basic-research",
+        "status": "informacja",
+        "uzasadnienie": "Strona naboru i komunikat wskazują ten adres jako ogólną stronę programu „Badania Podstawowe”."
+      },
+      {
+        "url": "https://eeagrants.org/pl/poland/programmes/basic-research/news/new-materials-applicants-basic-research-programme-calls",
+        "status": "informacja",
+        "uzasadnienie": "Komunikat z 20 lipca 2026 r. udostępnia Q&A i prezentację z webinaru. Prezentację ujęto w wykazie dokumentów, a odpowiedzi NCN uwzględniono w opisie naboru."
+      },
+      {
+        "url": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+        "status": "informacja",
+        "uzasadnienie": "Przekazana treść zawiera odpowiedzi NCN z webinarów z 8 lipca i 3 września 2026 r. Uwzględniono odpowiedzi dotyczące GRIEG BIS, w tym godzinę zamknięcia naboru i informację o wkładzie własnym. Odpowiedzi dotyczące wyłącznie C&C Kick-off, projektu SPARK i innych konkursów pominięto ze względu na ich odrębny zakres."
+      },
+      {
+        "url": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+        "status": "informacja",
+        "uzasadnienie": "Link w komunikacie prowadzi na stronę GRIEG BIS uwzględnioną w wykazie."
+      },
+      {
+        "url": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/coordinationcapacity-kick",
+        "status": "informacja",
+        "uzasadnienie": "Strona dotyczy odrębnego konkursu C&C Kick-off. Wspólne materiały dotyczące GRIEG BIS ujęto pod ich własnymi adresami."
+      },
+      {
+        "url": "https://www.ncn.gov.pl/en/matchmaking-tool-eea-norway-grants",
+        "status": "informacja",
+        "uzasadnienie": "Komunikat wskazuje narzędzie do wyszukiwania partnerów. FAQ potwierdza dobrowolność rejestracji."
+      },
+      {
+        "url": "https://www.forskningsradet.no/en/financing/research-organisations/approved-research-organisations/",
+        "status": "informacja",
+        "uzasadnienie": "FAQ wskazuje rejestr RCN jako odnośnik do weryfikacji kwalifikowalności konkretnego partnera norweskiego i uprawnień do stosowania stawek RCN."
+      },
+      {
+        "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32023H01640",
+        "status": "informacja",
+        "uzasadnienie": "FAQ przywołuje ogólne zalecenie Rady UE jako źródło definicji profili naukowców R1 i R2. Definicję stosowaną w naborze FAQ wiąże z przewodnikiem dla wnioskodawców i oceniających."
+      },
+      {
+        "url": "https://www.ncn.gov.pl/finansowanie-nauki/pomoc-publiczna",
+        "status": "informacja",
+        "uzasadnienie": "FAQ odsyła do ogólnego opisu zasad pomocy publicznej NCN. Odpowiedź dotycząca poziomu finansowania i wkładu własnego w GRIEG BIS znajduje się w przekazanej treści FAQ."
+      },
+      {
+        "url": "https://eeagrants.org/pl/poland/programmes/applied-research-and-innovation",
+        "status": "informacja",
+        "uzasadnienie": "FAQ podaje ten adres w odpowiedzi o planowanym konkursie dla badaczek w odrębnym programie „Badania stosowane i innowacje”."
+      }
+    ]
+  }
+}

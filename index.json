@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "nestai-tools/grantoza-calls",
-  "updated_at": "2026-11-16T13:15:23.192393+00:00",
+  "updated_at": "2026-12-02T16:50:03.203968+00:00",
   "calls": [
     {
       "title": "FELD.13.01 — Zdolności przemysłowe dla obronności i technologii podwójnego zastosowania (001/26)",
@@ -335,6 +335,51 @@
         "max_app_version_exclusive": null
       },
       "manifest_sha256": "7e23fdf81bacfeb4a58d2479bfe4fec8d4ab81d2d9adec6507c5da8e225c3ba7"
+    },
+    {
+      "title": "Konkurs GRIEG BIS w programie „Badania Podstawowe”, nabór nr 1.1 (2026)",
+      "summary": "Wzmacnianie doskonałości naukowej, internacjonalizacji i współpracy interdyscyplinarnej we wszystkich dziedzinach badań. Konkurs wspiera naukowców na wczesnym etapie kariery i kobiety w nauce oraz promuje otwartą naukę i stosowanie zasad FAIR w zarządzaniu danymi.",
+      "tags": [],
+      "official_url": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "organizer": "Narodowe Centrum Nauki (NCN)",
+      "program": "Badania Podstawowe",
+      "audience": {
+        "entity_types": [],
+        "company_sizes": [],
+        "regions": [],
+        "eligibility_summary": "Organizacje badawcze w rozumieniu rozporządzenia Komisji (UE) nr 651/2014, mające osobowość prawną i siedzibę w Polsce. Strona wskazuje art. 27 ust. 1 ustawy o Narodowym Centrum Nauki jako podstawę katalogu uprawnionych podmiotów.",
+        "evidence": {
+          "source": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+          "location": "Uprawnieni wnioskodawcy"
+        }
+      },
+      "schedule": {
+        "announced_on": "2026-06-17",
+        "opens_on": null,
+        "closes_on": "2026-09-30T14:00:00+02:00",
+        "planned_announcement": null,
+        "planned_opening": null,
+        "timezone": "Europe/Warsaw",
+        "events": [],
+        "evidence": {
+          "source": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+          "location": "Q&A: webinar 8 lipca 2026 r. / WSPÓŁPRACA BILATERALNA/PARTNERZY — odpowiedź o terminie składania listów intencyjnych podaje termin złożenia wniosku wraz z godziną i strefą. Datę publikacji i termin nadsyłania pytań podano w sekcji „Szczegóły naboru” na https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis. W przekazanych źródłach brakuje daty i godziny otwarcia naboru."
+        }
+      },
+      "id": "konkurs-grieg-bis-program-badania-podstawowe-nabor-nr-1-1-2026-cd1bdb2b",
+      "path": "calls/konkurs-grieg-bis-program-badania-podstawowe-nabor-nr-1-1-2026-cd1bdb2b",
+      "call_version": "1.0.0",
+      "created_with_app_version": "0.2.0",
+      "analyzed_with_app_version": "0.2.0",
+      "packaged_with_app_version": "0.2.0",
+      "published_at": "2026-12-02T16:50:02.723351+00:00",
+      "compatibility": {
+        "call_format_version": 1,
+        "fields_schema_version": 2,
+        "min_app_version": "0.2.0",
+        "max_app_version_exclusive": null
+      },
+      "manifest_sha256": "56aeffd9131f9459b900d942aca784137f05c4911fe38edded7af09092a4df3e"
     },
     {
       "title": "Rządowy Program Rozwoju Organizacji Obywatelskich PROO na lata 2018-2030 — edycja 2027, Priorytet 1a",

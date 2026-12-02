@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "id": "konkurs-grieg-bis-program-badania-podstawowe-nabor-nr-1-1-2026-cd1bdb2b",
+  "tytul": "Konkurs GRIEG BIS w programie „Badania Podstawowe”, nabór nr 1.1 (2026)",
+  "url": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+  "etap": "gotowy-do-wypelniania",
+  "informacje": {
+    "organizator": {
+      "wartosc": "Narodowe Centrum Nauki (NCN)",
+      "zrodlo": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "lokalizacja": "Uprawnieni wnioskodawcy — wskazanie NCN wynika z opisu podmiotów uprawnionych do składania wniosków w konkursach ogłaszanych przez NCN."
+    },
+    "program": {
+      "wartosc": "Badania Podstawowe",
+      "zrodlo": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "lokalizacja": "Szczegóły naboru / Powiązany program"
+    },
+    "dla_kogo": {
+      "wartosc": "Organizacje badawcze w rozumieniu rozporządzenia Komisji (UE) nr 651/2014, mające osobowość prawną i siedzibę w Polsce. Strona wskazuje art. 27 ust. 1 ustawy o Narodowym Centrum Nauki jako podstawę katalogu uprawnionych podmiotów.",
+      "zrodlo": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "lokalizacja": "Uprawnieni wnioskodawcy"
+    },
+    "cel": {
+      "wartosc": "Wzmacnianie doskonałości naukowej, internacjonalizacji i współpracy interdyscyplinarnej we wszystkich dziedzinach badań. Konkurs wspiera naukowców na wczesnym etapie kariery i kobiety w nauce oraz promuje otwartą naukę i stosowanie zasad FAIR w zarządzaniu danymi.",
+      "zrodlo": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "lokalizacja": "Wprowadzenie przed sekcją „Uprawnieni wnioskodawcy”"
+    },
+    "na_co": {
+      "wartosc": "Projekty badań podstawowych realizowane w międzynarodowym partnerstwie. Projekt ma odpowiadać co najmniej jednemu z trzech priorytetów — europejskiej transformacji ekologicznej, demokracji, rządom prawa i prawom człowieka lub włączeniu społecznemu i odporności.",
+      "zrodlo": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "lokalizacja": "Wprowadzenie przed sekcją „Uprawnieni wnioskodawcy”"
+    },
+    "obszar": {
+      "wartosc": "Badania i innowacje",
+      "zrodlo": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "lokalizacja": "Szczegóły naboru / Powiązany obszar programu"
+    },
+    "partnerstwa": {
+      "wartosc": "Projekt wymaga co najmniej jednego partnera z Norwegii, Islandii lub Liechtensteinu zatwierdzonego jako organizacja badawcza przez Research Council of Norway (RCN) lub Icelandic Centre for Research (Rannis). Partnerami mogą być także podmioty publiczne i prywatne, komercyjne i niekomercyjne, w tym organizacje pozarządowe, mające osobowość prawną i siedzibę w Polsce lub jednym z tych trzech państw. Podmioty z krajów trzecich mogą uczestniczyć bez finansowania z grantu.",
+      "zrodlo": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "lokalizacja": "Partnerstwa"
+    },
+    "budzet_naboru": {
+      "wartosc": "50 000 000 EUR",
+      "zrodlo": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "lokalizacja": "Szczegóły naboru / Dostępna kwota dofinansowania"
+    },
+    "minimalne_wsparcie": {
+      "wartosc": "800 000 EUR",
+      "zrodlo": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "lokalizacja": "Szczegóły naboru / Minimalna kwota dofinansowania"
+    },
+    "maksymalne_wsparcie": {
+      "wartosc": "1 500 000 EUR",
+      "zrodlo": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "lokalizacja": "Szczegóły naboru / Maksymalna kwota dofinansowania"
+    },
+    "wklad_wlasny": {
+      "wartosc": "Według FAQ NCN wkład własny nie jest wymagany. W odpowiedzi dotyczącej przedsiębiorców NCN wskazuje intensywność pomocy publicznej do 100% kosztów kwalifikowalnych badań podstawowych.",
+      "zrodlo": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+      "lokalizacja": "Q&A: webinar 3 września 2026 r. / KWALIFIKOWALNOŚĆ KOSZTÓW — odpowiedź o zasadach dofinansowania partnerów będących przedsiębiorcami"
+    },
+    "waluta_budzetu_projektu": {
+      "wartosc": "Budżet projektu sporządza się w PLN. Według FAQ do sprawdzenia limitów dofinansowania wyrażonych w EUR stosuje się kurs 1 EUR = 4,2426 PLN.",
+      "zrodlo": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+      "lokalizacja": "Q&A: webinar 3 września 2026 r. / KWALIFIKOWALNOŚĆ KOSZTÓW — odpowiedź o planowaniu budżetu w PLN przy limitach w EUR"
+    },
+    "terminy": {
+      "wartosc": {
+        "data_publikacji": "2026-06-17",
+        "poczatek": null,
+        "godzina_rozpoczecia": null,
+        "termin_nadsylania_pytan": "2026-09-29",
+        "koniec": "2026-09-30",
+        "godzina_zakonczenia": "14:00",
+        "strefa_czasowa": "CEST"
+      },
+      "zrodlo": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+      "lokalizacja": "Q&A: webinar 8 lipca 2026 r. / WSPÓŁPRACA BILATERALNA/PARTNERZY — odpowiedź o terminie składania listów intencyjnych podaje termin złożenia wniosku wraz z godziną i strefą. Datę publikacji i termin nadsyłania pytań podano w sekcji „Szczegóły naboru” na https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis. W przekazanych źródłach brakuje daty i godziny otwarcia naboru."
+    },
+    "sposob_zlozenia": {
+      "wartosc": "Jeden wniosek dla całego partnerstwa składa wnioskodawca elektronicznie w systemie OSF (https://osf.opi.org.pl).",
+      "zrodlo": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+      "lokalizacja": "Q&A: webinar 8 lipca 2026 r. / KWALIFIKOWALNOŚĆ KOSZTÓW — odpowiedź o budżecie partnera norweskiego w OSF. Adres systemu podano na stronie naboru w sekcji „Złóż wniosek tutaj”."
+    },
+    "kontakt": {
+      "wartosc": null,
+      "zrodlo": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+      "lokalizacja": "W przekazanych źródłach brakuje kontaktu wskazanego dla GRIEG BIS. Adres e-mail w FAQ podano w sekcji „KONKURS C&C KICK-OFF”."
+    },
+    "dostepnosc_formularza": {
+      "wartosc": {
+        "status": "dostepny",
+        "uzasadnienie": "Sekcja „Do pobrania” zawiera odnośnik do anglojęzycznego wzoru wniosku „4. Application form”, PDF, wersja 1.0 z 16 czerwca 2026 r.",
+        "url": "https://eeagrants.org/sites/default/files/group/18/2026-11/4-application-form_16.pdf"
+      },
+      "zrodlo": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/grieg-bis",
+      "lokalizacja": "Do pobrania / 4. Application form"
+    },
+    "faq": {
+      "wartosc": {
+        "url": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+        "opis": "Odpowiedzi NCN po webinarach z 8 lipca i 3 września 2026 r. dotyczą m.in. limitów wniosków, partnerstw i listów intencyjnych, wymogów formalnych, interdyscyplinarności, priorytetów, budżetu i kwalifikowalności kosztów. Komunikat o pierwszych materiałach opublikowano 20 lipca 2026 r.",
+        "komunikat": "https://eeagrants.org/pl/poland/programmes/basic-research/news/new-materials-applicants-basic-research-programme-calls"
+      },
+      "zrodlo": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+      "lokalizacja": "Q&A: webinar 8 lipca 2026 r. oraz Q&A: webinar 3 września 2026 r. Datę komunikatu podano na stronie naboru w sekcji „Powiązane treści”."
+    },
+    "rozbieznosci": [
+      {
+        "temat": "Data graniczna kwalifikowalności kosztów",
+        "zrodla": [
+          {
+            "zrodlo": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+            "lokalizacja": "Q&A: webinar 8 lipca 2026 r. / KWALIFIKOWALNOŚĆ KOSZTÓW — odpowiedź na pytanie o rozpoczęcie projektu po ogłoszeniu wyników",
+            "ustalenie": "Odpowiedź wskazuje 2030-12-31 jako koniec okresu kwalifikowalności określanego w umowie projektowej."
+          },
+          {
+            "zrodlo": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+            "lokalizacja": "Q&A: webinar 3 września 2026 r. / KWALIFIKOWALNOŚĆ KOSZTÓW — pytanie o przesunięcie terminu przywołanego z sekcji 3.5.1 przewodnika",
+            "ustalenie": "Pytanie przywołuje datę graniczną 2031-04-30. Odpowiedź NCN wskazuje, że zmiana daty wynikającej z ram prawnych jest niemożliwa."
+          }
+        ],
+        "uwaga": "Źródła mogą odnosić się do różnych granic kwalifikowalności. Zakres obu dat wymaga ustalenia na podstawie przewodnika i warunków umownych."
+      },
+      {
+        "temat": "Status kwoty 3 500 PLN przy stypendium",
+        "zrodla": [
+          {
+            "zrodlo": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+            "lokalizacja": "Q&A: webinar 8 lipca 2026 r. / KWALIFIKOWALNOŚĆ KOSZTÓW — pytania o minimalne stypendium",
+            "ustalenie": "Kwotę 3 500 PLN określono jako rekomendowane minimum stypendium naukowego NCN."
+          },
+          {
+            "zrodlo": "https://ncn.gov.pl/eeanorwaygrants/2021-2028/grieg-kickoff-faq",
+            "lokalizacja": "Q&A: webinar 3 września 2026 r. / KWALIFIKOWALNOŚĆ KOSZTÓW — odpowiedź na pytanie o stypendium doktoranckie w wysokości 6 500 PLN",
+            "ustalenie": "Kwotę 3 500 PLN określono jako minimum konkursowe niezależne od rodzaju stypendium."
+          }
+        ]
+      }
+    ]
+  },
+  "created_with_app_version": "0.2.0",
+  "analyzed_with_app_version": "0.2.0",
+  "analiza": {
+    "fingerprint_zrodel": "fc221799ed58a0e7f2bc2cd5c2e14b7e23014bdf1c270e66afe909a505f0e487",
+    "blokery": [],
+    "uwagi": [
+      "Budżet wymaga weryfikacji w OSF. Dla 22 pól wyliczanych dokumentacja nie pozwala ustalić bezpiecznej reguły. Pola pozostają tylko do odczytu i bez wyniku.",
+      "Publiczny wzór pokazuje zakres formularza. Szczegółowe reguły alokacji i walidacji należy potwierdzić w OSF."
+    ],
+    "nieodczytane_zrodla": [],
+    "zakonczono_at": "2026-11-21T18:11:44.358048+00:00",
+    "liczba_pol": 369,
+    "liczba_formularzy": 17,
+    "liczba_plikow_specyfikacji": 369,
+    "liczba_szablonow_kart": 10
+  }
+}
