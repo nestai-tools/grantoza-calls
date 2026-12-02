@@ -242,6 +242,13 @@ class Form:
 
     def calculate(self, loc, instance):
         op = loc['operacja']
+        if op == 'nieustalone':
+            return ''
+        if op == 'mapuj':
+            raw = self.value(loc['pole'], instance if loc.get('ta_sama_instancja') else None)
+            if raw and raw not in loc['mapa']:
+                self.issues.append(f'{loc["pole"]}: brak mapowania dla wartości {raw!r}.')
+            return str(loc['mapa'].get(raw, '')) if raw else ''
         if op == 'rok':
             from datetime import date
             raw = self.value(loc['pole'])
