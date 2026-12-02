@@ -1,0 +1,675 @@
+{
+  "tryb": "w-czesciach",
+  "liczba_dokumentow": 39,
+  "liczba_unikalnych": 39,
+  "liczba_czesci": 43,
+  "liczba_notatek": 44,
+  "plan": [
+    {
+      "id": "SRC-9ecf13e31768",
+      "role": "form",
+      "read": "full",
+      "reason": "Pierwszy do pełnego odczytu: podgląd s. 1 identyfikuje wzór GRIEG BIS z terminem 30.09.2026, zgodnym z ogłoszeniem. Odwzorować wszystkie pola, tabele, limity, wybory, warunki i załączniki; zachować zastrzeżenie o różnicach układu względem OSF."
+    },
+    {
+      "id": "SRC-26ba77417279",
+      "role": "rules",
+      "read": "full",
+      "reason": "Ogłoszenie określa warunki konkretnego konkursu, uprawnione podmioty, terminy i finansowanie. Pełny odczyt potrzebny do ustalenia wymagań i porównania z załącznikiem do uchwały."
+    },
+    {
+      "id": "SRC-e14687003ce1",
+      "role": "rules",
+      "read": "full",
+      "reason": "Polska wersja ogłoszenia wymaga pełnego odczytu i porównania z wersją angielską. Podgląd nie pozwala potwierdzić zgodności wszystkich warunków."
+    },
+    {
+      "id": "SRC-d2c557566f98",
+      "role": "instructions",
+      "read": "full",
+      "reason": "Przewodnik dla wnioskodawców i oceniających obejmuje kwalifikowalność, partnerstwo, kierownika oraz szczegółowe koszty. Odczytać całość, także dalsze rozdziały dotyczące wniosku i oceny."
+    },
+    {
+      "id": "SRC-7777098caeaf",
+      "role": "form",
+      "read": "full",
+      "reason": "Wzór umowy reguluje partnerstwo, budżet, zarządzanie i prawa do wyników. Pełny odczyt pozwoli ustalić wymagane dane i etap stosowania; nie traktować automatycznie jako załącznika składanego z wnioskiem."
+    },
+    {
+      "id": "SRC-f765f0ab5ff0",
+      "role": "form",
+      "read": "full",
+      "reason": "Wzór listu intencyjnego zawiera dane partnera, deklaracje, upoważnienia i podpis. Odczytać cały dokument z zachowaniem układu i ustalić obowiązek dołączenia na podstawie zasad konkursu."
+    },
+    {
+      "id": "SRC-7dd0f292f3a3",
+      "role": "instructions",
+      "read": "full",
+      "reason": "Instrukcja interpretuje pytania etyczne, odpowiedzi warunkowe i wymagane informacje. Spis treści obejmuje dziesięć obszarów; wszystkie trzeba zestawić z właściwym formularzem."
+    },
+    {
+      "id": "SRC-845a0c4d5005",
+      "role": "instructions",
+      "read": "full",
+      "reason": "Instrukcja planu zarządzania danymi zawiera pytania i powiązane wskazówki w tabelach, także dla projektów niewytwarzających danych. Zachować pełne przyporządkowanie pytań do objaśnień."
+    },
+    {
+      "id": "SRC-739020360e14",
+      "role": "rules",
+      "read": "full",
+      "reason": "Kodeks wskazuje zgodność z zasadami rzetelności jako warunek finansowania. Odczytać całość, aby uwzględnić deklaracje, planowanie badań, dane, współpracę i konflikty interesów."
+    },
+    {
+      "id": "SRC-321e1e28b827",
+      "role": "instructions",
+      "read": "full",
+      "reason": "Procedura obejmuje przygotowanie formularza, załączniki, potwierdzenia, podpisy i wysłanie przez OSF. Dotyczy czynności przed złożeniem, dlatego wymaga pełnego odczytu."
+    },
+    {
+      "id": "SRC-e45012232cc2",
+      "role": "rules",
+      "read": "full",
+      "reason": "Dokument normatywny opisuje powoływanie ekspertów oraz wyłączenia i konflikty interesów. Pełny odczyt pozwoli oddzielić organizację oceny od wymagań wobec wnioskodawcy."
+    },
+    {
+      "id": "SRC-6791146c64af",
+      "role": "other",
+      "read": "full",
+      "reason": "Pełny odczyt wykazu odnośników potrzebny do powiązania dokumentów paczki z podstawami konkursu i identyfikacji braków dokumentacji. Lista linków nie zastępuje treści dokumentów docelowych."
+    },
+    {
+      "id": "SRC-929b148128ee",
+      "role": "instructions",
+      "read": "full",
+      "reason": "Prezentacja zawiera wyjaśnienia oceny i kosztów GRIEG BIS oraz informacje o innych konkursach. Odczytać całość, rozdzielając programy i porównując wyjaśnienia z obowiązującymi zasadami."
+    },
+    {
+      "id": "SRC-06b13c0d83a1",
+      "role": "other",
+      "read": "full",
+      "reason": "Raport przywołano w FAQ, a podgląd pokazuje tylko część statystyk płci. Pełny odczyt pozwoli ustalić zakres danych i ich ewentualny związek z oceną; nie wyprowadzać z wykresów samodzielnych kryteriów ani progów."
+    },
+    {
+      "id": "SRC-998f2468d0c4",
+      "role": "rules",
+      "read": "full",
+      "reason": "Regulacje EOG wraz z załącznikami stanowią ramy prawne konkursu. Odczytać całość, zachowując lokalizacje zasad kwalifikowalności, partnerstwa, finansowania i wyboru projektów."
+    },
+    {
+      "id": "SRC-b168259954fb",
+      "role": "rules",
+      "read": "full",
+      "reason": "Uchwała przyjmuje ogłoszenie i przewodnik jako załączniki oraz określa alokację. Pełny odczyt potrzebny do ustalenia podstawy obowiązywania dokumentacji."
+    },
+    {
+      "id": "SRC-8022ce86aefe",
+      "role": "rules",
+      "read": "full",
+      "reason": "Ogłoszenie będące załącznikiem do uchwały wymaga pełnego odczytu. Podobny podgląd do SRC-26ba77417279 przy odmiennym SHA-256 nie potwierdza tożsamości całej treści."
+    },
+    {
+      "id": "SRC-b785ad3e29a4",
+      "role": "rules",
+      "read": "full",
+      "reason": "Polska wersja załącznika wymaga pełnego porównania z wersją angielską i SRC-e14687003ce1. Różne SHA-256 nie pozwalają uznać dokumentów za duplikaty na podstawie podglądu."
+    },
+    {
+      "id": "SRC-fedec17610ed",
+      "role": "instructions",
+      "read": "full",
+      "reason": "Przewodnik stanowiący załącznik do uchwały jest kluczowy dla interpretacji formularza i zasad oceny. Odczytać całość i porównać z SRC-d2c557566f98; zgodność spisu treści nie potwierdza zgodności dokumentów."
+    },
+    {
+      "id": "SRC-6d3ed9c84645",
+      "role": "instructions",
+      "read": "full",
+      "reason": "Dokument zawiera oficjalny słownik paneli głównych i pomocniczych wymaganych we wzorze. Odczytać wszystkie pozycje, zachować kody i nazwy oraz sprawdzić zakres wersji względem konkursu."
+    },
+    {
+      "id": "SRC-2fbfe796de3c",
+      "role": "rules",
+      "read": "full",
+      "reason": "Regulamin stypendiów określa uprawnione osoby, kwoty i warunki finansowania istotne dla budżetu. Oddzielić te zasady od późniejszej punktacji kandydatów na stypendystów."
+    },
+    {
+      "id": "SRC-50c34e7555ee",
+      "role": "rules",
+      "read": "full",
+      "reason": "Strona opisuje ustalanie występowania pomocy publicznej, dodatkowe pola i załączniki. Odczytać całość, a zastosowanie ogólnych instrukcji potwierdzić w zasadach GRIEG BIS."
+    },
+    {
+      "id": "SRC-31722d6918e8",
+      "role": "rules",
+      "read": "full",
+      "reason": "Dokument określa sposób ustalania występowania pomocy publicznej i zawiera istotne przypisy. Pełny odczyt potrzebny do interpretacji deklaracji bez zakładania dopuszczalności pomocy w tym konkursie."
+    },
+    {
+      "id": "SRC-42cbe6768d1f",
+      "role": "rules",
+      "read": "full",
+      "reason": "Pierwotne rozporządzenie wymaga pełnego odczytu i zestawienia z dostarczonymi tekstami jednolitymi oraz zmianami. Nie przenosić historycznych progów i zasad de minimis do wzoru konkursu."
+    },
+    {
+      "id": "SRC-7943be12b0bb",
+      "role": "rules",
+      "read": "full",
+      "reason": "Wytyczne obejmują kwalifikowalność, składanie wniosków, kryteria, punktację i procedurę oceny. Odczytać całość wraz z dalszymi rozdziałami i ustalić relację do zasad GRIEG BIS."
+    },
+    {
+      "id": "SRC-9ec9fd39f2f7",
+      "role": "rules",
+      "read": "full",
+      "reason": "Umowa programu określa hierarchię dokumentów i obowiązki wdrożeniowe. Pełny odczyt, także załączników obecnych w pliku, pozwoli ustalić warunki szczególne i zakres polskiej wersji."
+    },
+    {
+      "id": "SRC-e6de018c9082",
+      "role": "rules",
+      "read": "full",
+      "reason": "Umowa wraz z Annex I i Annex II może zawierać warunki szczególne programu. Odczytać całość i porównać zakres z polską wersją, zachowując hierarchię dokumentów."
+    },
+    {
+      "id": "SRC-95e8c1bc83c0",
+      "role": "rules",
+      "read": "full",
+      "reason": "FAQ wyjaśnia limity wniosków, konfiguracje partnerstwa i dokumenty; obejmuje też C&C Kick-off. Odczytać wszystkie pytania i odpowiedzi, rozdzielić konkursy i odnotować ewentualne sprzeczności z zasadami."
+    },
+    {
+      "id": "SRC-ecbe5df4e1b1",
+      "role": "rules",
+      "read": "full",
+      "reason": "Uchwała zmienia regulamin i zasady oceny przywołane w FAQ. Pełny odczyt potrzebny do powiązania zmian z załącznikiem oraz ustalenia zakresu ich zastosowania."
+    },
+    {
+      "id": "SRC-fb9d52cd22d7",
+      "role": "rules",
+      "read": "full",
+      "reason": "Regulamin zawiera ograniczenia składania wniosków oraz załączniki z kryteriami i kosztami innych konkursów. Odczytać całość, lecz do GRIEG BIS przypisać wyłącznie postanowienia mające potwierdzone zastosowanie."
+    },
+    {
+      "id": "SRC-563fdd7aaf2e",
+      "role": "rules",
+      "read": "full",
+      "reason": "Tekst jednolity z 2022 r. jest przywołany w dokumentacji pomocy publicznej. Pełny odczyt i porównanie z późniejszymi zmianami potrzebne do uniknięcia stosowania historycznego brzmienia."
+    },
+    {
+      "id": "SRC-95af3b6d519c",
+      "role": "rules",
+      "read": "full",
+      "reason": "Zmiana dotyczy kosztów obliczanych ryczałtem i progu notyfikacji. Odczytać całość, w tym wejście w życie, i zestawić z tekstem jednolitym z 2025 r."
+    },
+    {
+      "id": "SRC-4a764829d94b",
+      "role": "rules",
+      "read": "full",
+      "reason": "Tekst jednolity z 2025 r. uwzględnia wskazane zmiany z 2023 i 2024 r. Odczytać pełne przepisy i przypisy; sama data dokumentu nie potwierdza aktualności ani zastosowania do konkursu."
+    },
+    {
+      "id": "SRC-77d2ca5716c2",
+      "role": "form",
+      "read": "full",
+      "reason": "Warunkowy formularz pomocy publicznej wymaga odczytu wszystkich arkuszy, tabel, przypisów, pól wejściowych i ewentualnych formuł. Podgląd jednego arkusza nie wystarcza; zastosowanie ustalić według zasad konkursu."
+    },
+    {
+      "id": "SRC-c16cabe58db4",
+      "role": "form",
+      "read": "full",
+      "reason": "Wzór deklaracji dotyczy pomocy na te same koszty kwalifikowalne. Odczytać obie wersje językowe, przypisy, pola i wymagania podpisu oraz ustalić warunek dołączenia."
+    },
+    {
+      "id": "SRC-143ad482e11e",
+      "role": "form",
+      "read": "full",
+      "reason": "Wzór obejmuje deklarację VAT i warunkowe uzasadnienie braku możliwości odzyskania podatku. Odczytać całość obu wersji językowych wraz z przypisami i wymaganiami podpisu."
+    },
+    {
+      "id": "SRC-b93bead2f52c",
+      "role": "form",
+      "read": "full",
+      "reason": "Oświadczenie zawiera kilka niezależnych przesłanek wykluczenia. Pełny odczyt potrzebny do zachowania zakresu deklaracji, odniesień prawnych i podpisów; zastosowanie wymaga potwierdzenia w zasadach konkursu."
+    },
+    {
+      "id": "SRC-f52b87768af9",
+      "role": "form",
+      "read": "full",
+      "reason": "Załącznik zbiera informacje o wykorzystaniu aparatury i sposobie oszacowania kosztów amortyzacji. Odczytać cały wzór i przypisy, a dopuszczalność wydatku ustalić z dokumentacji GRIEG BIS."
+    },
+    {
+      "id": "SRC-4c88a09e7e9b",
+      "role": "form",
+      "read": "full",
+      "reason": "Wzór zawiera tabelę alternatywnych warunków współpracy i instrukcję wskazania co najmniej jednego z nich. Pełny odczyt musi zachować tabelę, obie wersje językowe, przypisy oraz warunek stosowania."
+    }
+  ],
+  "czesci": [
+    {
+      "id": "SRC-26ba77417279:part-0001",
+      "source": "SRC-26ba77417279",
+      "sha256": "a0efa6ec6d545a8e3848f747370306fca2eab1a7ed165db59ba38fa0e54f6592",
+      "title": "1. Call text",
+      "startByte": 0,
+      "endByte": 35540,
+      "firstPage": 1,
+      "lastPage": 10
+    },
+    {
+      "id": "SRC-e14687003ce1:part-0001",
+      "source": "SRC-e14687003ce1",
+      "sha256": "90b1e1dd2e57c1481b48cc064fd1c931399f4fff5e6ff4822557ee01216c0061",
+      "title": "2. Call text in Polish",
+      "startByte": 0,
+      "endByte": 37607,
+      "firstPage": 1,
+      "lastPage": 12
+    },
+    {
+      "id": "SRC-d2c557566f98:part-0001",
+      "source": "SRC-d2c557566f98",
+      "sha256": "ea3180907498654fd1c581a1bea00504f7657a43070edafce25d48849f81d116",
+      "title": "3. Guide for Applicants and Evaluators",
+      "startByte": 0,
+      "endByte": 137994,
+      "firstPage": 1,
+      "lastPage": 36
+    },
+    {
+      "id": "SRC-9ecf13e31768:part-0001",
+      "source": "SRC-9ecf13e31768",
+      "sha256": "f98e77b771e456293d293f9653c76093ef98c037f616c8feccc20fcea1d311bd",
+      "title": "4. Application form",
+      "startByte": 0,
+      "endByte": 92577,
+      "firstPage": 1,
+      "lastPage": 15
+    },
+    {
+      "id": "SRC-7777098caeaf:part-0001",
+      "source": "SRC-7777098caeaf",
+      "sha256": "5831b2d77d9c7293e8113b880c3da87fe81caca4192efef8399bc50c6a3aa2b8",
+      "title": "5. Partnership agreement template",
+      "startByte": 0,
+      "endByte": 62757,
+      "firstPage": null,
+      "lastPage": null
+    },
+    {
+      "id": "SRC-f765f0ab5ff0:part-0001",
+      "source": "SRC-f765f0ab5ff0",
+      "sha256": "a036f4c4b9b4088068c898a39aee5ee2542881beb38ca0be9a416c47e2d4b3b2",
+      "title": "6. Letter of Intent template",
+      "startByte": 0,
+      "endByte": 2276,
+      "firstPage": null,
+      "lastPage": null
+    },
+    {
+      "id": "SRC-7dd0f292f3a3:part-0001",
+      "source": "SRC-7dd0f292f3a3",
+      "sha256": "0b011acd5f35cbfd1b1e14da84ab7447c656e0c1f87cb736d7012638174e2eec",
+      "title": "12. Guidelines for applicants to complete the Ethics Issues form in the research project",
+      "startByte": 0,
+      "endByte": 52672,
+      "firstPage": 1,
+      "lastPage": 17
+    },
+    {
+      "id": "SRC-845a0c4d5005:part-0001",
+      "source": "SRC-845a0c4d5005",
+      "sha256": "fabaeb66bc595dd5e756825e24dcfcdc28bb750408b062a4a8eb6a7757a6c599",
+      "title": "11. Guidelines for applicants to complete the Data Management Plan form in the research project",
+      "startByte": 0,
+      "endByte": 28912,
+      "firstPage": 1,
+      "lastPage": 7
+    },
+    {
+      "id": "SRC-739020360e14:part-0001",
+      "source": "SRC-739020360e14",
+      "sha256": "22fa5f4cb2b130a07a8f91604b748ecfdb87d3055f979f8b1b33401f6262b8b7",
+      "title": "13. Code of the National Science Centre on research integrity and applying for research funding",
+      "startByte": 0,
+      "endByte": 56930,
+      "firstPage": 1,
+      "lastPage": 20
+    },
+    {
+      "id": "SRC-321e1e28b827:part-0001",
+      "source": "SRC-321e1e28b827",
+      "sha256": "be43447113ce347fa2bc42e08df33b2818833d70a58820ef8e54453b309701b1",
+      "title": "14. Proposal submission procedure",
+      "startByte": 0,
+      "endByte": 14987,
+      "firstPage": 1,
+      "lastPage": 8
+    },
+    {
+      "id": "SRC-e45012232cc2:part-0001",
+      "source": "SRC-e45012232cc2",
+      "sha256": "068b2d15abb2d795cf44ca98d44a0b77032b8892d07ba63ba6b0a83809303617",
+      "title": "15. Expert Teams of the National Science Centre – formation and appointing",
+      "startByte": 0,
+      "endByte": 6611,
+      "firstPage": 1,
+      "lastPage": 3
+    },
+    {
+      "id": "SRC-6791146c64af:part-0001",
+      "source": "SRC-6791146c64af",
+      "sha256": "0819b8b70e4e227e76603f6308d41c0f6c96387e0ddb520b7cdf75f80777d3d7",
+      "title": "Links",
+      "startByte": 0,
+      "endByte": 1277,
+      "firstPage": null,
+      "lastPage": null
+    },
+    {
+      "id": "SRC-929b148128ee:part-0001",
+      "source": "SRC-929b148128ee",
+      "sha256": "e69f0efd86c2f0787cc7cf85600e18b41f18c117f20249356e7a4744d5b9beb5",
+      "title": "Prezentacja z webinaru dla konkursów GRIEG BIS i C&C Kick-off (8 lipca 2026 r.)",
+      "startByte": 0,
+      "endByte": 52097,
+      "firstPage": 1,
+      "lastPage": 80
+    },
+    {
+      "id": "SRC-06b13c0d83a1:part-0001",
+      "source": "SRC-06b13c0d83a1",
+      "sha256": "31f0352474454864891617180d241b992180f5b474a8a0d65de6a6315c477bc5",
+      "title": "Raport NCN o rozkładzie płci przywołany w FAQ (statystyki poglądowe)",
+      "startByte": 0,
+      "endByte": 118006,
+      "firstPage": 1,
+      "lastPage": 26
+    },
+    {
+      "id": "SRC-998f2468d0c4:part-0001",
+      "source": "SRC-998f2468d0c4",
+      "sha256": "9d075933c8ce0bacff5e79182316f83cbd5cccccc01ea40dde75fd564e3711a2",
+      "title": "Regulation on the implementation of the EEA Financial Mechanism 2021–2028 wraz z załącznikami",
+      "startByte": 0,
+      "endByte": 149906,
+      "firstPage": 1,
+      "lastPage": 25
+    },
+    {
+      "id": "SRC-998f2468d0c4:part-0002",
+      "source": "SRC-998f2468d0c4",
+      "sha256": "9d075933c8ce0bacff5e79182316f83cbd5cccccc01ea40dde75fd564e3711a2",
+      "title": "Regulation on the implementation of the EEA Financial Mechanism 2021–2028 wraz z załącznikami",
+      "startByte": 149906,
+      "endByte": 299830,
+      "firstPage": 25,
+      "lastPage": 49
+    },
+    {
+      "id": "SRC-998f2468d0c4:part-0003",
+      "source": "SRC-998f2468d0c4",
+      "sha256": "9d075933c8ce0bacff5e79182316f83cbd5cccccc01ea40dde75fd564e3711a2",
+      "title": "Regulation on the implementation of the EEA Financial Mechanism 2021–2028 wraz z załącznikami",
+      "startByte": 299830,
+      "endByte": 429494,
+      "firstPage": 49,
+      "lastPage": 82
+    },
+    {
+      "id": "SRC-b168259954fb:part-0001",
+      "source": "SRC-b168259954fb",
+      "sha256": "600511668eec781ef3f5410bab06586374b7bb2ea593e3d16970782e06cc97bd",
+      "title": "Uchwała Rady NCN nr 50/2026 z 11 czerwca 2026 r. w sprawie warunków przyznawania środków w konkursie GRIEG Bis",
+      "startByte": 0,
+      "endByte": 2670,
+      "firstPage": 1,
+      "lastPage": 2
+    },
+    {
+      "id": "SRC-8022ce86aefe:part-0001",
+      "source": "SRC-8022ce86aefe",
+      "sha256": "816c62e07605847487ea595e582c88212369e972b288a011a6a41b9181402bd0",
+      "title": "Call for proposals GRIEG BIS — załącznik nr 1 do uchwały nr 50/2026",
+      "startByte": 0,
+      "endByte": 35540,
+      "firstPage": 1,
+      "lastPage": 10
+    },
+    {
+      "id": "SRC-b785ad3e29a4:part-0001",
+      "source": "SRC-b785ad3e29a4",
+      "sha256": "c58d281d6ad3e8542becd0c9854923bdddedab51ad4a7f79f8645b7ee39d3cdc",
+      "title": "Ogłoszenie o konkursie GRIEG BIS — załącznik nr 1, wersja polska",
+      "startByte": 0,
+      "endByte": 37607,
+      "firstPage": 1,
+      "lastPage": 12
+    },
+    {
+      "id": "SRC-fedec17610ed:part-0001",
+      "source": "SRC-fedec17610ed",
+      "sha256": "091f7e4fffc915552578675a09834f3f877e730dc6c024c34cfaef3b1109160a",
+      "title": "Guide for Applicants and Evaluators — GRIEG BIS Call for Proposals — załącznik nr 2",
+      "startByte": 0,
+      "endByte": 137994,
+      "firstPage": 1,
+      "lastPage": 36
+    },
+    {
+      "id": "SRC-6d3ed9c84645:part-0001",
+      "source": "SRC-6d3ed9c84645",
+      "sha256": "11b13e27acdd227b31f04cabd35d169a4abbf8d2d43ecd807f63df08e3629a11",
+      "title": "NCN Panels",
+      "startByte": 0,
+      "endByte": 54443,
+      "firstPage": null,
+      "lastPage": null
+    },
+    {
+      "id": "SRC-2fbfe796de3c:part-0001",
+      "source": "SRC-2fbfe796de3c",
+      "sha256": "e6c54801dbe5098b9ea45cbf8d40ef65c9c760f9aff5421edddfec738f7bbc4e",
+      "title": "Regulations for Awarding NCN Scholarships for NCN-funded Research Projects",
+      "startByte": 0,
+      "endByte": 8454,
+      "firstPage": 1,
+      "lastPage": 3
+    },
+    {
+      "id": "SRC-50c34e7555ee:part-0001",
+      "source": "SRC-50c34e7555ee",
+      "sha256": "05ce880c4b9bd1296e89d88bbe1bc7837910503d319832b145581a194434b5d2",
+      "title": "State aid",
+      "startByte": 0,
+      "endByte": 32168,
+      "firstPage": null,
+      "lastPage": null
+    },
+    {
+      "id": "SRC-31722d6918e8:part-0001",
+      "source": "SRC-31722d6918e8",
+      "sha256": "d5f1dc13f518eae32953493e34285896fba6d9aed12b753396909620dceb47c0",
+      "title": "Rules governing application for state aid",
+      "startByte": 0,
+      "endByte": 7370,
+      "firstPage": 1,
+      "lastPage": 2
+    },
+    {
+      "id": "SRC-42cbe6768d1f:part-0001",
+      "source": "SRC-42cbe6768d1f",
+      "sha256": "1b69bbdfcdee9cebeeb59536c3bbb3fa778a3155f8003cf1f4ce3761c829945d",
+      "title": "Rozporządzenie MNiSW z 9 września 2015 r. w sprawie warunków i trybu udzielania pomocy publicznej za pośrednictwem NCN",
+      "startByte": 0,
+      "endByte": 15937,
+      "firstPage": 1,
+      "lastPage": 4
+    },
+    {
+      "id": "SRC-7943be12b0bb:part-0001",
+      "source": "SRC-7943be12b0bb",
+      "sha256": "2e1c276d9379e63ac4da3e527375f473b4881bb8b7995cda00212aedd2a8206b",
+      "title": "Guideline for Research and Innovation Programmes — Programme Area 03, EEA and Norwegian Financial Mechanisms 2021–2028",
+      "startByte": 0,
+      "endByte": 70714,
+      "firstPage": 1,
+      "lastPage": 29
+    },
+    {
+      "id": "SRC-9ec9fd39f2f7:part-0001",
+      "source": "SRC-9ec9fd39f2f7",
+      "sha256": "d773d7dc6a4497144f408373fd44458b4b8772a14aeef0a088682aadf074ece9",
+      "title": "Programme agreement PL Basic Research — wersja polska",
+      "startByte": 0,
+      "endByte": 43220,
+      "firstPage": null,
+      "lastPage": null
+    },
+    {
+      "id": "SRC-e6de018c9082:part-0001",
+      "source": "SRC-e6de018c9082",
+      "sha256": "de4ba82d2ea3c0b964ab264ec37f51a76250582c15684e5442e56087754b4382",
+      "title": "Programme Agreement PL-Basic Research — EEA Financial Mechanism 2021–2028, wraz z Annex I i Annex II",
+      "startByte": 0,
+      "endByte": 67027,
+      "firstPage": 1,
+      "lastPage": 18
+    },
+    {
+      "id": "SRC-95e8c1bc83c0:part-0001",
+      "source": "SRC-95e8c1bc83c0",
+      "sha256": "916111f054c5fe0de44e37dbbb13000672f9e8cf832e65d8bb62ae7233226516",
+      "title": "Najczęściej zadawane pytania (FAQ): GRIEG and C&C Kick-off",
+      "startByte": 0,
+      "endByte": 104648,
+      "firstPage": null,
+      "lastPage": null
+    },
+    {
+      "id": "SRC-ecbe5df4e1b1:part-0001",
+      "source": "SRC-ecbe5df4e1b1",
+      "sha256": "cfe7537c67528ed9f9de8fff47014de3f7678088917f5ea89e7169911c471c1b",
+      "title": "Uchwała Rady NCN nr 18/2026 z 12 lutego 2026 r. w sprawie zmiany Regulaminu przyznawania środków na realizację zadań finansowanych przez Narodowe Centrum Nauki w zakresie projektów badawczych",
+      "startByte": 0,
+      "endByte": 2267,
+      "firstPage": 1,
+      "lastPage": 1
+    },
+    {
+      "id": "SRC-fb9d52cd22d7:part-0001",
+      "source": "SRC-fb9d52cd22d7",
+      "sha256": "07056391e705c184ac33161678b5a50e258c30dae32500f612bb481b7661d17c",
+      "title": "Regulamin przyznawania środków na realizację zadań finansowanych przez Narodowe Centrum Nauki w zakresie projektów badawczych — załącznik do uchwały nr 18/2026",
+      "startByte": 0,
+      "endByte": 149996,
+      "firstPage": 1,
+      "lastPage": 38
+    },
+    {
+      "id": "SRC-fb9d52cd22d7:part-0002",
+      "source": "SRC-fb9d52cd22d7",
+      "sha256": "07056391e705c184ac33161678b5a50e258c30dae32500f612bb481b7661d17c",
+      "title": "Regulamin przyznawania środków na realizację zadań finansowanych przez Narodowe Centrum Nauki w zakresie projektów badawczych — załącznik do uchwały nr 18/2026",
+      "startByte": 149996,
+      "endByte": 189286,
+      "firstPage": 38,
+      "lastPage": 50
+    },
+    {
+      "id": "SRC-563fdd7aaf2e:part-0001",
+      "source": "SRC-563fdd7aaf2e",
+      "sha256": "20d33c288dc2df90c5bf111e7a5d444708e6f994b0a5e9267fe3e3b78d68797f",
+      "title": "Obwieszczenie Ministra Edukacji i Nauki z 12 lipca 2022 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia w sprawie warunków i trybu udzielania pomocy publicznej za pośrednictwem Narodowego Centrum Nauki — Dz.U. 2022 poz. 1696",
+      "startByte": 0,
+      "endByte": 17849,
+      "firstPage": 1,
+      "lastPage": 5
+    },
+    {
+      "id": "SRC-95af3b6d519c:part-0001",
+      "source": "SRC-95af3b6d519c",
+      "sha256": "f67766cfde494e5cb4540c9c716b1e10c0d26d0c8600d1e0339781262012820e",
+      "title": "Rozporządzenie Ministra Edukacji i Nauki z 4 grudnia 2023 r. zmieniające rozporządzenie w sprawie warunków i trybu udzielania pomocy publicznej za pośrednictwem Narodowego Centrum Nauki — Dz.U. 2023 poz. 2638",
+      "startByte": 0,
+      "endByte": 2403,
+      "firstPage": 1,
+      "lastPage": 1
+    },
+    {
+      "id": "SRC-4a764829d94b:part-0001",
+      "source": "SRC-4a764829d94b",
+      "sha256": "66fac3851d7ae24854499a15e3989671b742bdbbbd5c87f17197e674cb281882",
+      "title": "Obwieszczenie Ministra Nauki i Szkolnictwa Wyższego z 4 lutego 2025 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia w sprawie warunków i trybu udzielania pomocy publicznej za pośrednictwem Narodowego Centrum Nauki — Dz.U. 2025 poz. 185",
+      "startByte": 0,
+      "endByte": 19589,
+      "firstPage": 1,
+      "lastPage": 5
+    },
+    {
+      "id": "SRC-77d2ca5716c2:part-0001",
+      "source": "SRC-77d2ca5716c2",
+      "sha256": "ca5ba1e2aaa322087ec266bf66276f626f33761bd67e6e204d539bd6242bc28e",
+      "title": "Formularz informacji przedstawianych przy ubieganiu się o pomoc inną niż pomoc w rolnictwie lub rybołówstwie, pomoc de minimis lub pomoc de minimis w rolnictwie i rybołówstwie",
+      "startByte": 0,
+      "endByte": 149911,
+      "firstPage": null,
+      "lastPage": null
+    },
+    {
+      "id": "SRC-77d2ca5716c2:part-0002",
+      "source": "SRC-77d2ca5716c2",
+      "sha256": "ca5ba1e2aaa322087ec266bf66276f626f33761bd67e6e204d539bd6242bc28e",
+      "title": "Formularz informacji przedstawianych przy ubieganiu się o pomoc inną niż pomoc w rolnictwie lub rybołówstwie, pomoc de minimis lub pomoc de minimis w rolnictwie i rybołówstwie",
+      "startByte": 149911,
+      "endByte": 290724,
+      "firstPage": null,
+      "lastPage": null
+    },
+    {
+      "id": "SRC-c16cabe58db4:part-0001",
+      "source": "SRC-c16cabe58db4",
+      "sha256": "19b3d97fe7a93f9159d94de8eae588668d8639cd0023cc5059a6f129f74d7437",
+      "title": "Oświadczenie o nieotrzymaniu pomocy publicznej na wnioskowane koszty kwalifikowalne",
+      "startByte": 0,
+      "endByte": 3112,
+      "firstPage": null,
+      "lastPage": null
+    },
+    {
+      "id": "SRC-143ad482e11e:part-0001",
+      "source": "SRC-143ad482e11e",
+      "sha256": "ed46f62c1f08b019dc598e3dd05b0e21c3a5d5d81de17dee602009a463eadd61",
+      "title": "Oświadczenie o kwalifikowalności podatku VAT",
+      "startByte": 0,
+      "endByte": 5856,
+      "firstPage": null,
+      "lastPage": null
+    },
+    {
+      "id": "SRC-b93bead2f52c:part-0001",
+      "source": "SRC-b93bead2f52c",
+      "sha256": "8621185622592329714965910e1bf0d4e3d70745e1727437309927f976ed3bc4",
+      "title": "Oświadczenie o braku okoliczności wyłączających udzielenie pomocy publicznej",
+      "startByte": 0,
+      "endByte": 5526,
+      "firstPage": null,
+      "lastPage": null
+    },
+    {
+      "id": "SRC-f52b87768af9:part-0001",
+      "source": "SRC-f52b87768af9",
+      "sha256": "72cdb4fa5d628e946b63c713c7a5df855ced51ee527e0481aac5bdda835d8f4d",
+      "title": "Informacja dotycząca amortyzacji aparatury wraz z podaniem stawek amortyzacyjnych",
+      "startByte": 0,
+      "endByte": 4970,
+      "firstPage": null,
+      "lastPage": null
+    },
+    {
+      "id": "SRC-4c88a09e7e9b:part-0001",
+      "source": "SRC-4c88a09e7e9b",
+      "sha256": "f248866982306c668e32802e6e602fb722eb2f47e7bb81376252856ac3c43947",
+      "title": "Oświadczenie dotyczące współpracy przedsiębiorstwa z organizacją prowadzącą badania",
+      "startByte": 0,
+      "endByte": 8558,
+      "firstPage": null,
+      "lastPage": null
+    }
+  ]
+}
